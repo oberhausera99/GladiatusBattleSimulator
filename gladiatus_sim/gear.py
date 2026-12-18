@@ -72,7 +72,7 @@ class Merc:
 
     def cap(self, a: str) -> float:
         b = self.base(a)
-        return b + math.floor(b / 2) + self.level
+        return math.floor(b * 1.53) + self.level      # measured on a real level 371 mercenary
 
 
 @dataclass
@@ -102,16 +102,18 @@ class GearData:
         self.suffixes = {x["id"]: x for x in _load("suffixes.json")}
         self.goods = {x["id"]: x for x in _load("forging-goods.json")}
         recipes = _load("prefixes_suffixes_recipes.json")
+        # every prefix x suffix combination can be forged in the game (the fansite's recipe file only
+        # lacks the combined recipes of the newest affixes, so it is not used to decide what exists)
         pairs = []
-        for k in recipes:
-            a, b = (int(v) for v in k.split("-"))
+        for a in [0] + list(self.prefixes):
             pa = self.prefixes.get(a) if a else None
-            sb = self.suffixes.get(b) if b else None
-            if (a and pa is None) or (b and sb is None) or (not a and not b):
+            if pa and pa.get("underworld"):
                 continue
-            if (pa and pa.get("underworld")) or (sb and sb.get("underworld")):
-                continue
-            pairs.append((a, b))
+            for b in [0] + list(self.suffixes):
+                sb = self.suffixes.get(b) if b else None
+                if (not a and not b) or (sb and sb.get("underworld")):
+                    continue
+                pairs.append((a, b))
         self.recipes = recipes
         self.pairs = pairs
         self._pair_arrays()
@@ -461,7 +463,13 @@ class Optimizer:
                 need[m] = need.get(m, 0) + n
             a = c.prefix["id"] if c.prefix else 0
             b = c.suffix["id"] if c.suffix else 0
-            for gid, n in self.data.recipes.get(f"{a}-{b}", {}).items():
+            rec = self.data.recipes.get(f"{a}-{b}")
+            if rec is None:      # newest affixes: no combined recipe known, add the single ones (approximation)
+                for aff in (c.prefix, c.suffix):
+                    for m, n in (aff or {}).get("materials", {}).items():
+                        need[m] = need.get(m, 0) + n
+                continue
+            for gid, n in rec.items():
                 name = self.data.goods.get(int(gid), {}).get("name", f"#{gid}")
                 need[name] = need.get(name, 0) + n
         return need
