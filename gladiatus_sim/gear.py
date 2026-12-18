@@ -342,7 +342,8 @@ class Build:
 
 class Optimizer:
     def __init__(self, merc: Merc, enemy=None, rarity: str = "red",
-                 conditioned: bool = False, data: Optional[GearData] = None, max_item_level: Optional[int] = None):
+                 conditioned: bool = False, data: Optional[GearData] = None, max_item_level: Optional[int] = None,
+                 weapon_enchant: float = 0.0, armour_enchant: float = 0.0):
         self.merc = merc
         self.enemy = enemy or reference_enemy()
         self.data = data or GearData(rarity, conditioned)
@@ -355,7 +356,13 @@ class Optimizer:
             v, idx = self.data.slot_vectors(bt, merc)
             lvl = np.array([(b.get("level") or 0) + self.data.p_level[i] + self.data.s_level[i] for b, i in idx])
             ok = lvl <= self.max_item_level
-            self.vecs[bt] = v[ok]
+            v = v[ok].copy()
+            if bt == "weapons":              # grindstone: flat damage on the weapon
+                v[:, COLS.index("dmin")] += weapon_enchant
+                v[:, COLS.index("dmax")] += weapon_enchant
+            elif bt not in ("rings", "amulets"):   # protective gear enchant: flat armour
+                v[:, COLS.index("armour")] += armour_enchant
+            self.vecs[bt] = v
             self.index[bt] = [x for x, keep in zip(idx, ok) if keep]
 
     def candidate(self, btype: str, row: int) -> Candidate:
