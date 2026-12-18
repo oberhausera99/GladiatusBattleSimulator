@@ -1,0 +1,1327 @@
+[
+  {
+    "name": "Club",
+    "level": 1,
+    "damageMin": 1,
+    "damageMax": 3,
+    "durability": 1072,
+    "conditioning": 269,
+    "gold": 14,
+    "materials": {
+      "Wood": 2
+    },
+    "type": "weapons",
+    "id": "1-1"
+  },
+  {
+    "name": "Short sword",
+    "level": 1,
+    "damageMin": 2,
+    "damageMax": 2,
+    "durability": 1314,
+    "conditioning": 329,
+    "gold": 14,
+    "materials": {
+      "Leather": 1,
+      "Iron": 1
+    },
+    "type": "weapons",
+    "id": "1-2"
+  },
+  {
+    "name": "Short dagger",
+    "level": 1,
+    "damageMin": 1,
+    "damageMax": 4,
+    "damageMinOffset": -1,
+    "durability": 1419,
+    "conditioning": 355,
+    "gold": 15,
+    "materials": {
+      "Leather": 1,
+      "Iron": 1
+    },
+    "type": "weapons",
+    "id": "1-3"
+  },
+  {
+    "name": "Battle sickle",
+    "level": 2,
+    "damageMin": 1,
+    "damageMax": 4,
+    "durability": 3072,
+    "conditioning": 769,
+    "gold": 42,
+    "materials": {
+      "Wood": 1,
+      "Iron": 2
+    },
+    "type": "weapons",
+    "id": "1-4"
+  },
+  {
+    "name": "Broad sword",
+    "level": 3,
+    "damageMin": 2,
+    "damageMax": 4,
+    "durability": 3809,
+    "conditioning": 953,
+    "gold": 79,
+    "materials": {
+      "Leather": 1,
+      "Iron": 3
+    },
+    "type": "weapons",
+    "id": "1-5"
+  },
+  {
+    "name": "Sharp dagger",
+    "level": 2,
+    "damageMin": 2,
+    "damageMax": 3,
+    "durability": 2958,
+    "conditioning": 740,
+    "gold": 42,
+    "materials": {
+      "Leather": 1,
+      "Iron": 2
+    },
+    "type": "weapons",
+    "id": "1-13"
+  },
+  {
+    "name": "Gut graze",
+    "level": 3,
+    "damageMin": 3,
+    "damageMax": 3,
+    "durability": 4437,
+    "conditioning": 1110,
+    "gold": 80,
+    "materials": {
+      "Leather": 2,
+      "Iron": 2
+    },
+    "type": "weapons",
+    "id": "1-6"
+  },
+  {
+    "name": "Trident",
+    "level": 4,
+    "damageMin": 2,
+    "damageMax": 5,
+    "durability": 5917,
+    "conditioning": 1480,
+    "gold": 126,
+    "materials": {
+      "Copper": 2,
+      "Leather": 1,
+      "Iron": 3
+    },
+    "type": "weapons",
+    "id": "1-7"
+  },
+  {
+    "name": "Long sword",
+    "level": 4,
+    "damageMin": 3,
+    "damageMax": 4,
+    "durability": 5917,
+    "conditioning": 1480,
+    "gold": 128,
+    "materials": {
+      "Copper": 1,
+      "Leather": 1,
+      "Iron": 3
+    },
+    "type": "weapons",
+    "id": "1-8"
+  },
+  {
+    "name": "Axe",
+    "level": 4,
+    "damageMin": 1,
+    "damageMax": 6,
+    "durability": 5917,
+    "conditioning": 1480,
+    "gold": 130,
+    "materials": {
+      "Wood": 3,
+      "Leather": 1,
+      "Iron": 2
+    },
+    "type": "weapons",
+    "id": "1-9"
+  },
+  {
+    "name": "Trident lance",
+    "level": 5,
+    "damageMin": 2,
+    "damageMax": 6,
+    "durability": 7396,
+    "conditioning": 1850,
+    "gold": 185,
+    "materials": {
+      "Wood": 1,
+      "Copper": 2,
+      "Leather": 1,
+      "Iron": 3
+    },
+    "type": "weapons",
+    "id": "1-10"
+  },
+  {
+    "name": "Seax",
+    "level": 5,
+    "damageMin": 3,
+    "damageMax": 5,
+    "durability": 7396,
+    "conditioning": 1850,
+    "gold": 185,
+    "materials": {
+      "Wood": 3,
+      "Iron": 4
+    },
+    "type": "weapons",
+    "id": "1-19"
+  },
+  {
+    "name": "Broad Axe",
+    "level": 6,
+    "damageMin": 2,
+    "damageMax": 7,
+    "durability": 8876,
+    "conditioning": 2219,
+    "gold": 247,
+    "materials": {
+      "Wood": 3,
+      "Leather": 1,
+      "Iron": 3
+    },
+    "type": "weapons",
+    "id": "1-11"
+  },
+  {
+    "name": "Hammer",
+    "level": 6,
+    "damageMin": 3,
+    "damageMax": 6,
+    "durability": 8876,
+    "conditioning": 2219,
+    "gold": 251,
+    "materials": {
+      "Wood": 4,
+      "Leather": 1,
+      "Iron": 3
+    },
+    "type": "weapons",
+    "id": "1-12"
+  },
+  {
+    "name": "Angel of death",
+    "level": 7,
+    "damageMin": 2,
+    "damageMax": 8,
+    "durability": 10356,
+    "conditioning": 2589,
+    "gold": 321,
+    "materials": {
+      "Wood": 2,
+      "Copper": 2,
+      "Leather": 1,
+      "Iron": 4
+    },
+    "type": "weapons",
+    "id": "1-14"
+  },
+  {
+    "name": "Battle staff",
+    "level": 7,
+    "damageMin": 2,
+    "damageMax": 9,
+    "durability": 10356,
+    "conditioning": 2589,
+    "gold": 331,
+    "materials": {
+      "Wood": 5,
+      "Iron": 4
+    },
+    "type": "weapons",
+    "id": "1-20"
+  },
+  {
+    "name": "Schiavone",
+    "level": 8,
+    "damageMin": 4,
+    "damageMax": 7,
+    "durability": 11835,
+    "conditioning": 2959,
+    "gold": 399,
+    "materials": {
+      "Copper": 3,
+      "Iron": 7
+    },
+    "type": "weapons",
+    "id": "1-15"
+  },
+  {
+    "name": "Khopesh",
+    "level": 8,
+    "damageMin": 4,
+    "damageMax": 8,
+    "durability": 11835,
+    "conditioning": 2959,
+    "gold": 411,
+    "materials": {
+      "Copper": 5,
+      "Iron": 5
+    },
+    "type": "weapons",
+    "id": "1-17"
+  },
+  {
+    "name": "Gladius",
+    "level": 9,
+    "damageMin": 3,
+    "damageMax": 9,
+    "durability": 13314,
+    "conditioning": 3329,
+    "gold": 483,
+    "materials": {
+      "Copper": 3,
+      "Leather": 1,
+      "Iron": 7
+    },
+    "type": "weapons",
+    "id": "1-16"
+  },
+  {
+    "name": "Spear",
+    "level": 9,
+    "damageMin": 4,
+    "damageMax": 10,
+    "durability": 13314,
+    "conditioning": 3329,
+    "gold": 498,
+    "materials": {
+      "Wood": 7,
+      "Leather": 1,
+      "Iron": 3
+    },
+    "type": "weapons",
+    "id": "1-18"
+  },
+  {
+    "name": "Planks",
+    "level": 1,
+    "armour": 30,
+    "durability": 928,
+    "conditioning": 233,
+    "gold": 13,
+    "materials": {
+      "Wood": 2
+    },
+    "type": "shields",
+    "id": "2-1"
+  },
+  {
+    "name": "Wooden shield",
+    "level": 2,
+    "armour": 40,
+    "durability": 2400,
+    "conditioning": 600,
+    "gold": 36,
+    "materials": {
+      "Wood": 2,
+      "Iron": 1
+    },
+    "type": "shields",
+    "id": "2-2"
+  },
+  {
+    "name": "Round shield",
+    "level": 3,
+    "armour": 50,
+    "durability": 3943,
+    "conditioning": 986,
+    "gold": 68,
+    "materials": {
+      "Wood": 2,
+      "Iron": 2
+    },
+    "type": "shields",
+    "id": "2-3"
+  },
+  {
+    "name": "Viking Shield",
+    "level": 3,
+    "armour": 55,
+    "durability": 5090,
+    "conditioning": 1273,
+    "gold": 69,
+    "materials": {
+      "Wood": 2,
+      "Iron": 2
+    },
+    "type": "shields",
+    "id": "2-11"
+  },
+  {
+    "name": "Net",
+    "level": 4,
+    "armour": 60,
+    "durability": 5679,
+    "conditioning": 1420,
+    "gold": 106,
+    "materials": {
+      "Leather": 5
+    },
+    "type": "shields",
+    "id": "2-4"
+  },
+  {
+    "name": "Dragonshield",
+    "level": 5,
+    "armour": 70,
+    "durability": 8484,
+    "conditioning": 2122,
+    "gold": 151,
+    "materials": {
+      "Copper": 3,
+      "Iron": 4
+    },
+    "type": "shields",
+    "id": "2-5"
+  },
+  {
+    "name": "Egyptian Shield",
+    "level": 5,
+    "armour": 75,
+    "durability": 8484,
+    "conditioning": 2122,
+    "gold": 154,
+    "materials": {
+      "Wood": 4,
+      "Iron": 2
+    },
+    "type": "shields",
+    "id": "2-12"
+  },
+  {
+    "name": "Silvershield",
+    "level": 6,
+    "armour": 80,
+    "durability": 10181,
+    "conditioning": 2546,
+    "gold": 202,
+    "materials": {
+      "Copper": 3,
+      "Iron": 4
+    },
+    "type": "shields",
+    "id": "2-6"
+  },
+  {
+    "name": "Towershield",
+    "level": 7,
+    "armour": 90,
+    "durability": 11879,
+    "conditioning": 2970,
+    "gold": 260,
+    "materials": {
+      "Copper": 2,
+      "Leather": 2,
+      "Iron": 5
+    },
+    "type": "shields",
+    "id": "2-7"
+  },
+  {
+    "name": "Fireshield",
+    "level": 8,
+    "armour": 100,
+    "durability": 13576,
+    "conditioning": 3394,
+    "gold": 324,
+    "materials": {
+      "Copper": 2,
+      "Leather": 2,
+      "Iron": 6
+    },
+    "type": "shields",
+    "id": "2-8"
+  },
+  {
+    "name": "Firetowershield",
+    "level": 9,
+    "armour": 110,
+    "durability": 15272,
+    "conditioning": 3819,
+    "gold": 394,
+    "materials": {
+      "Copper": 3,
+      "Leather": 3,
+      "Iron": 6
+    },
+    "type": "shields",
+    "id": "2-9"
+  },
+  {
+    "name": "Titanium Shield",
+    "level": 10,
+    "armour": 120,
+    "durability": 16970,
+    "conditioning": 4243,
+    "gold": 470,
+    "materials": {
+      "Iron": 12
+    },
+    "type": "shields",
+    "id": "2-10"
+  },
+  {
+    "name": "Rags",
+    "level": 1,
+    "armour": 10,
+    "durability": 1072,
+    "conditioning": 269,
+    "gold": 11,
+    "materials": {
+      "Leather": 2
+    },
+    "type": "armour",
+    "id": "3-1"
+  },
+  {
+    "name": "Leather armour",
+    "level": 1,
+    "armour": 15,
+    "durability": 1314,
+    "conditioning": 329,
+    "gold": 11,
+    "materials": {
+      "Copper": 1,
+      "Leather": 1
+    },
+    "type": "armour",
+    "id": "3-2"
+  },
+  {
+    "name": "Double leather",
+    "level": 2,
+    "armour": 20,
+    "durability": 2839,
+    "conditioning": 710,
+    "gold": 32,
+    "materials": {
+      "Copper": 1,
+      "Leather": 2
+    },
+    "type": "armour",
+    "id": "3-3"
+  },
+  {
+    "name": "Copper shoulders",
+    "level": 3,
+    "armour": 30,
+    "durability": 4829,
+    "conditioning": 1208,
+    "gold": 60,
+    "materials": {
+      "Copper": 2,
+      "Leather": 1,
+      "Iron": 2
+    },
+    "type": "armour",
+    "id": "3-4"
+  },
+  {
+    "name": "Half plate",
+    "level": 4,
+    "armour": 40,
+    "durability": 7436,
+    "conditioning": 1859,
+    "gold": 95,
+    "materials": {
+      "Iron": 5
+    },
+    "type": "armour",
+    "id": "3-5"
+  },
+  {
+    "name": "Crocodile Plate Armour",
+    "level": 4,
+    "armour": 40,
+    "durability": 7436,
+    "conditioning": 1859,
+    "gold": 93,
+    "materials": {
+      "Leather": 3,
+      "Iron": 2
+    },
+    "type": "armour",
+    "id": "3-12"
+  },
+  {
+    "name": "Copper plate",
+    "level": 5,
+    "armour": 50,
+    "durability": 9294,
+    "conditioning": 2324,
+    "gold": 136,
+    "materials": {
+      "Copper": 5,
+      "Iron": 2
+    },
+    "type": "armour",
+    "id": "3-6"
+  },
+  {
+    "name": "Chainmail armour",
+    "level": 6,
+    "armour": 60,
+    "durability": 11153,
+    "conditioning": 2789,
+    "gold": 182,
+    "materials": {
+      "Copper": 3,
+      "Iron": 5
+    },
+    "type": "armour",
+    "id": "3-7"
+  },
+  {
+    "name": "Iron plate",
+    "level": 7,
+    "armour": 70,
+    "durability": 13012,
+    "conditioning": 3254,
+    "gold": 235,
+    "materials": {
+      "Copper": 3,
+      "Iron": 6
+    },
+    "type": "armour",
+    "id": "3-8"
+  },
+  {
+    "name": "Full plate",
+    "level": 8,
+    "armour": 80,
+    "durability": 14872,
+    "conditioning": 3718,
+    "gold": 293,
+    "materials": {
+      "Copper": 2,
+      "Leather": 2,
+      "Iron": 7
+    },
+    "type": "armour",
+    "id": "3-9"
+  },
+  {
+    "name": "Iron shoulders",
+    "level": 9,
+    "armour": 90,
+    "durability": 16731,
+    "conditioning": 4183,
+    "gold": null,
+    "materials": {
+      "Copper": 2,
+      "Leather": 2,
+      "Iron": 7
+    },
+    "type": "armour",
+    "id": "3-10"
+  },
+  {
+    "name": "Hard leather armour",
+    "level": 10,
+    "armour": 100,
+    "durability": 18589,
+    "conditioning": 4648,
+    "gold": 426,
+    "materials": {
+      "Leather": 12
+    },
+    "type": "armour",
+    "id": "3-11"
+  },
+  {
+    "name": "Leather cap",
+    "level": 1,
+    "armour": 5,
+    "durability": 1072,
+    "conditioning": 269,
+    "gold": 9,
+    "materials": {
+      "Leather": 2
+    },
+    "type": "helmets",
+    "id": "4-1"
+  },
+  {
+    "name": "Iron cap",
+    "level": 1,
+    "armour": 7,
+    "durability": 1314,
+    "conditioning": 329,
+    "gold": 9,
+    "materials": {
+      "Iron": 2
+    },
+    "type": "helmets",
+    "id": "4-2"
+  },
+  {
+    "name": "Myrmillo",
+    "level": 2,
+    "armour": 10,
+    "durability": 3035,
+    "conditioning": 759,
+    "gold": 24,
+    "materials": {
+      "Copper": 1,
+      "Iron": 2
+    },
+    "type": "helmets",
+    "id": "4-3"
+  },
+  {
+    "name": "Thracian",
+    "level": 2,
+    "armour": 13,
+    "durability": 3219,
+    "conditioning": 805,
+    "gold": 24,
+    "materials": {
+      "Copper": 1,
+      "Iron": 2
+    },
+    "type": "helmets",
+    "id": "4-4"
+  },
+  {
+    "name": "Gladiator helmet",
+    "level": 3,
+    "armour": 15,
+    "durability": 3219,
+    "conditioning": 805,
+    "gold": 24,
+    "materials": {
+      "Copper": 1,
+      "Iron": 3
+    },
+    "type": "helmets",
+    "id": "4-5"
+  },
+  {
+    "name": "Skull helmet",
+    "level": 4,
+    "armour": 20,
+    "durability": 7119,
+    "conditioning": 1780,
+    "gold": 73,
+    "materials": {
+      "Copper": 3,
+      "Iron": 3
+    },
+    "type": "helmets",
+    "id": "4-6"
+  },
+  {
+    "name": "Copper helmet",
+    "level": 5,
+    "armour": 25,
+    "durability": 8899,
+    "conditioning": 2225,
+    "gold": 105,
+    "materials": {
+      "Copper": 5,
+      "Leather": 1
+    },
+    "type": "helmets",
+    "id": "4-11"
+  },
+  {
+    "name": "Viking helmet",
+    "level": 6,
+    "armour": 30,
+    "durability": 10679,
+    "conditioning": 2670,
+    "gold": 142,
+    "materials": {
+      "Leather": 3,
+      "Iron": 4
+    },
+    "type": "helmets",
+    "id": "4-7"
+  },
+  {
+    "name": "Centurio",
+    "level": 7,
+    "armour": 35,
+    "durability": 12459,
+    "conditioning": 3115,
+    "gold": 184,
+    "materials": {
+      "Copper": 6,
+      "Iron": 3
+    },
+    "type": "helmets",
+    "id": "4-8"
+  },
+  {
+    "name": "Spike helmet",
+    "level": 8,
+    "armour": 40,
+    "durability": 14238,
+    "conditioning": 3560,
+    "gold": 231,
+    "materials": {
+      "Copper": 7,
+      "Iron": 3
+    },
+    "type": "helmets",
+    "id": "4-12"
+  },
+  {
+    "name": "Spectacled Helmet",
+    "level": 7,
+    "armour": 35,
+    "durability": 179,
+    "conditioning": 3115,
+    "gold": 179,
+    "materials": {
+      "Iron": 9
+    },
+    "type": "helmets",
+    "id": "4-13"
+  },
+  {
+    "name": "Centurio full helmet",
+    "level": 9,
+    "armour": 45,
+    "durability": 16018,
+    "conditioning": 4005,
+    "gold": 283,
+    "materials": {
+      "Copper": 7,
+      "Iron": 5
+    },
+    "type": "helmets",
+    "id": "4-9"
+  },
+  {
+    "name": "Brass centurio",
+    "level": 10,
+    "armour": 50,
+    "durability": 17798,
+    "conditioning": 4450,
+    "gold": 340,
+    "materials": {
+      "Copper": 7,
+      "Leather": 1,
+      "Iron": 4
+    },
+    "type": "helmets",
+    "id": "4-10"
+  },
+  {
+    "name": "Leather gloves",
+    "level": 1,
+    "armour": 3,
+    "durability": 1779,
+    "conditioning": 445,
+    "gold": 7,
+    "materials": {
+      "Leather": 2
+    },
+    "type": "gloves",
+    "id": "5-1"
+  },
+  {
+    "name": "Copper bracers",
+    "level": 2,
+    "armour": 6,
+    "durability": 3559,
+    "conditioning": 890,
+    "gold": 21,
+    "materials": {
+      "Copper": 2,
+      "Leather": 1
+    },
+    "type": "gloves",
+    "id": "5-2"
+  },
+  {
+    "name": "Copper gloves",
+    "level": 3,
+    "armour": 9,
+    "durability": 5339,
+    "conditioning": 1335,
+    "gold": 39,
+    "materials": {
+      "Copper": 2,
+      "Leather": 2
+    },
+    "type": "gloves",
+    "id": "5-3"
+  },
+  {
+    "name": "Leather battle gloves",
+    "level": 4,
+    "armour": 12,
+    "durability": 7119,
+    "conditioning": 1780,
+    "gold": 60,
+    "materials": {
+      "Leather": 5
+    },
+    "type": "gloves",
+    "id": "5-4"
+  },
+  {
+    "name": "Leather bracers",
+    "level": 5,
+    "armour": 15,
+    "durability": 8899,
+    "conditioning": 2225,
+    "gold": 90,
+    "materials": {
+      "Copper": 3,
+      "Leather": 4
+    },
+    "type": "gloves",
+    "id": "5-5"
+  },
+  {
+    "name": "Iron gauntlets",
+    "level": 6,
+    "armour": 18,
+    "durability": 10679,
+    "conditioning": 2670,
+    "gold": 122,
+    "materials": {
+      "Leather": 5,
+      "Iron": 3
+    },
+    "type": "gloves",
+    "id": "5-6"
+  },
+  {
+    "name": "Studded gloves",
+    "level": 7,
+    "armour": 21,
+    "durability": 12459,
+    "conditioning": 3115,
+    "gold": 158,
+    "materials": {
+      "Copper": 1,
+      "Leather": 5,
+      "Iron": 3
+    },
+    "type": "gloves",
+    "id": "5-7"
+  },
+  {
+    "name": "Plate bracers",
+    "level": 8,
+    "armour": 24,
+    "durability": 14238,
+    "conditioning": 3560,
+    "gold": 199,
+    "materials": {
+      "Leather": 6,
+      "Iron": 4
+    },
+    "type": "gloves",
+    "id": "5-8"
+  },
+  {
+    "name": "Plate gauntlets",
+    "level": 9,
+    "armour": 27,
+    "durability": 16018,
+    "conditioning": 4005,
+    "gold": 245,
+    "materials": {
+      "Leather": 7,
+      "Iron": 5
+    },
+    "type": "gloves",
+    "id": "5-9"
+  },
+  {
+    "name": "Sandals",
+    "level": 1,
+    "armour": 6,
+    "durability": 1779,
+    "conditioning": 445,
+    "gold": 10,
+    "materials": {
+      "Wood": 1,
+      "Leather": 1
+    },
+    "type": "shoes",
+    "id": "8-1"
+  },
+  {
+    "name": "Leather sandals",
+    "level": 2,
+    "armour": 12,
+    "durability": 3559,
+    "conditioning": 890,
+    "gold": 28,
+    "materials": {
+      "Leather": 3
+    },
+    "type": "shoes",
+    "id": "8-2"
+  },
+  {
+    "name": "Leather boots",
+    "level": 3,
+    "armour": 18,
+    "durability": 5339,
+    "conditioning": 1335,
+    "gold": 53,
+    "materials": {
+      "Leather": 4
+    },
+    "type": "shoes",
+    "id": "8-3"
+  },
+  {
+    "name": "Leather battle boots",
+    "level": 4,
+    "armour": 24,
+    "durability": 7119,
+    "conditioning": 1780,
+    "gold": 84,
+    "materials": {
+      "Copper": 1,
+      "Leather": 4
+    },
+    "type": "shoes",
+    "id": "8-4"
+  },
+  {
+    "name": "Copper bandages",
+    "level": 5,
+    "armour": 30,
+    "durability": 8899,
+    "conditioning": 2225,
+    "gold": 120,
+    "materials": {
+      "Copper": 3,
+      "Leather": 3
+    },
+    "type": "shoes",
+    "id": "8-5"
+  },
+  {
+    "name": "Hunting boots",
+    "level": 6,
+    "armour": 36,
+    "durability": 10679,
+    "conditioning": 2670,
+    "gold": 162,
+    "materials": {
+      "Copper": 3,
+      "Leather": 4
+    },
+    "type": "shoes",
+    "id": "8-6"
+  },
+  {
+    "name": "Hard leather bandages",
+    "level": 7,
+    "armour": 42,
+    "durability": 12459,
+    "conditioning": 3115,
+    "gold": 209,
+    "materials": {
+      "Leather": 9
+    },
+    "type": "shoes",
+    "id": "8-7"
+  },
+  {
+    "name": "Silver battle boots",
+    "level": 8,
+    "armour": 48,
+    "durability": 14238,
+    "conditioning": 3560,
+    "gold": 262,
+    "materials": {
+      "Wood": 2,
+      "Leather": 5,
+      "Iron": 3
+    },
+    "type": "shoes",
+    "id": "8-8"
+  },
+  {
+    "name": "Studded boots",
+    "level": 9,
+    "armour": 54,
+    "durability": 16018,
+    "conditioning": 4005,
+    "gold": 320,
+    "materials": {
+      "Copper": 5,
+      "Leather": 6,
+      "Iron": 1
+    },
+    "type": "shoes",
+    "id": "8-9"
+  },
+  {
+    "name": "Plate boots",
+    "level": 10,
+    "armour": 60,
+    "durability": 17798,
+    "conditioning": 4450,
+    "gold": 383,
+    "materials": {
+      "Leather": 7,
+      "Iron": 6
+    },
+    "type": "shoes",
+    "id": "8-10"
+  },
+  {
+    "name": "Blue ring",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 20,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "rings",
+    "id": "6-1"
+  },
+  {
+    "name": "Malachite ring",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 20,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "rings",
+    "id": "6-2"
+  },
+  {
+    "name": "Golden ring",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 20,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "rings",
+    "id": "6-3"
+  },
+  {
+    "name": "Silver ring",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 20,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "rings",
+    "id": "6-4"
+  },
+  {
+    "name": "Dragon ring",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 20,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "rings",
+    "id": "6-5"
+  },
+  {
+    "name": "Ruby ring",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 20,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "rings",
+    "id": "6-6"
+  },
+  {
+    "name": "Scarab",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 20,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "rings",
+    "id": "6-7"
+  },
+  {
+    "name": "Triskele",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 20,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "rings",
+    "id": "6-8"
+  },
+  {
+    "name": "Gold symbol",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 28,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "amulets",
+    "id": "9-1"
+  },
+  {
+    "name": "Silver wreath",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 28,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "amulets",
+    "id": "9-2"
+  },
+  {
+    "name": "Carnelian pendant",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 28,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "amulets",
+    "id": "9-3"
+  },
+  {
+    "name": "Silver relict",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 28,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "amulets",
+    "id": "9-4"
+  },
+  {
+    "name": "Sugilith pendant",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 28,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "amulets",
+    "id": "9-5"
+  },
+  {
+    "name": "Malachite pendant",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 28,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "amulets",
+    "id": "9-6"
+  },
+  {
+    "name": "Star talisman",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 28,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "amulets",
+    "id": "9-7"
+  },
+  {
+    "name": "Ruby pendant",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 28,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "amulets",
+    "id": "9-8"
+  },
+  {
+    "name": "Ra`s Eye",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 28,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "amulets",
+    "id": "9-9"
+  },
+  {
+    "name": "Fibula",
+    "level": 1,
+    "armour": null,
+    "durability": 240,
+    "conditioning": 60,
+    "gold": 28,
+    "materials": {
+      "Copper": 2
+    },
+    "type": "amulets",
+    "id": "9-10"
+  }
+]

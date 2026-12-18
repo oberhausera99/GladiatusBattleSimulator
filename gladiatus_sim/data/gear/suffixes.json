@@ -1,0 +1,7476 @@
+[
+  {
+    "id": 100,
+    "name": "+1",
+    "level": 1,
+    "stats": {},
+    "materials": {}
+  },
+  {
+    "id": 101,
+    "name": "+2",
+    "level": 2,
+    "stats": {},
+    "materials": {}
+  },
+  {
+    "id": 102,
+    "name": "+3",
+    "level": 3,
+    "stats": {},
+    "materials": {}
+  },
+  {
+    "id": 103,
+    "name": "+4",
+    "level": 4,
+    "stats": {
+      "intelligence": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {}
+  },
+  {
+    "id": 104,
+    "name": "+5",
+    "level": 5,
+    "stats": {
+      "constitution": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {}
+  },
+  {
+    "id": 105,
+    "name": "+6",
+    "level": 6,
+    "stats": {
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {}
+  },
+  {
+    "id": 106,
+    "name": "+7",
+    "level": 7,
+    "stats": {
+      "dexterity": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {}
+  },
+  {
+    "id": 107,
+    "name": "+8",
+    "level": 8,
+    "stats": {
+      "agility": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {}
+  },
+  {
+    "id": 108,
+    "name": "+9",
+    "level": 9,
+    "stats": {
+      "charisma": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {}
+  },
+  {
+    "name": "of Brightness",
+    "level": 10,
+    "stats": {
+      "charisma": {
+        "flat": 10,
+        "percent": 10
+      }
+    },
+    "materials": {
+      "Fur": 6
+    },
+    "id": 16
+  },
+  {
+    "name": "of Fear",
+    "level": 10,
+    "stats": {
+      "agility": {
+        "flat": 0,
+        "percent": -2
+      },
+      "constitution": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sapphire": 3,
+      "Earth Mark": 3
+    },
+    "id": 2
+  },
+  {
+    "name": "of Glory",
+    "level": 10,
+    "stats": {
+      "damage": {
+        "flat": 1,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 2
+      }
+    },
+    "materials": {
+      "Bone Splinter": 6
+    },
+    "id": 11
+  },
+  {
+    "name": "of Grace",
+    "level": 10,
+    "stats": {
+      "dexterity": {
+        "flat": 5,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 10
+      }
+    },
+    "materials": {
+      "Fur": 4,
+      "Gauze Strip": 2
+    },
+    "id": 6
+  },
+  {
+    "name": "of Liturgy",
+    "level": 10,
+    "stats": {
+      "healing": {
+        "flat": 16,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sapphire": 6
+    },
+    "id": 111
+  },
+  {
+    "name": "of Looseness",
+    "level": 10,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 6
+      }
+    },
+    "materials": {
+      "Bone Splinter": 6
+    },
+    "id": 110
+  },
+  {
+    "name": "of Readiness",
+    "level": 10,
+    "stats": {
+      "health": {
+        "flat": 20,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 5
+      }
+    },
+    "materials": {
+      "Earth Mark": 4,
+      "Sapphire": 2
+    },
+    "id": 21
+  },
+  {
+    "name": "of Regret",
+    "level": 10,
+    "stats": {
+      "strength": {
+        "flat": 1,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 1,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 112
+  },
+  {
+    "name": "of Skill",
+    "level": 10,
+    "stats": {
+      "dexterity": {
+        "flat": 0,
+        "percent": 2
+      },
+      "agility": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Gauze Strip": 3,
+      "Earth Mark": 3
+    },
+    "id": 5
+  },
+  {
+    "name": "of Stars",
+    "level": 10,
+    "stats": {
+      "damage": {
+        "flat": 1,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 2
+      }
+    },
+    "materials": {
+      "Fur": 1,
+      "Bone Splinter": 5
+    },
+    "id": 18
+  },
+  {
+    "name": "of Tears",
+    "level": 10,
+    "stats": {
+      "constitution": {
+        "flat": -10,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 25
+  },
+  {
+    "name": "of Weakness",
+    "level": 10,
+    "stats": {},
+    "materials": {},
+    "id": 57
+  },
+  {
+    "name": "of Downfall",
+    "level": 11,
+    "stats": {
+      "strength": {
+        "flat": 1,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 113
+  },
+  {
+    "name": "of Eradication",
+    "level": 11,
+    "stats": {
+      "agility": {
+        "flat": 0,
+        "percent": 7
+      },
+      "critical_attack_value": {
+        "flat": 3,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Gauze Strip": 5,
+      "Earth Mark": 2
+    },
+    "id": 115
+  },
+  {
+    "name": "of Inquisitiveness",
+    "level": 11,
+    "stats": {
+      "healing": {
+        "flat": 20,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 3,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sapphire": 7
+    },
+    "id": 114
+  },
+  {
+    "name": "of the Clouds",
+    "level": 11,
+    "stats": {
+      "health": {
+        "flat": 5,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Gauze Strip": 4,
+      "Sapphire": 4
+    },
+    "id": 48
+  },
+  {
+    "name": "of Normality",
+    "level": 12,
+    "stats": {
+      "health": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sapphire": 7
+    },
+    "id": 43
+  },
+  {
+    "name": "of Rapidity",
+    "level": 12,
+    "stats": {
+      "agility": {
+        "flat": 10,
+        "percent": 10
+      }
+    },
+    "materials": {
+      "Earth Mark": 7
+    },
+    "id": 17
+  },
+  {
+    "name": "of Reprisal",
+    "level": 12,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 9
+      }
+    },
+    "materials": {
+      "Bone Splinter": 7
+    },
+    "id": 118
+  },
+  {
+    "name": "of the Hills",
+    "level": 12,
+    "stats": {
+      "constitution": {
+        "flat": 4,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fur": 3,
+      "Sapphire": 5
+    },
+    "id": 51
+  },
+  {
+    "name": "of the Sea",
+    "level": 12,
+    "stats": {
+      "health": {
+        "flat": 10,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 4,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Gauze Strip": 3,
+      "Sapphire": 2,
+      "Earth Mark": 2
+    },
+    "id": 53
+  },
+  {
+    "name": "of Willpower",
+    "level": 12,
+    "stats": {
+      "armour": {
+        "flat": 57,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 4,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 8,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fur": 1,
+      "Cotton Wool": 1,
+      "Earth Mark": 5
+    },
+    "id": 116
+  },
+  {
+    "name": "of Wounds",
+    "level": 12,
+    "stats": {
+      "healing": {
+        "flat": 24,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sapphire": 7
+    },
+    "id": 117
+  },
+  {
+    "name": "of Blood",
+    "level": 13,
+    "stats": {
+      "health": {
+        "flat": 10,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sapphire": 4,
+      "Earth Mark": 4
+    },
+    "id": 40
+  },
+  {
+    "name": "of Decapitation",
+    "level": 13,
+    "stats": {
+      "dexterity": {
+        "flat": 1,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 10
+      },
+      "critical_attack_value": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fur": 2,
+      "Gauze Strip": 6
+    },
+    "id": 121
+  },
+  {
+    "name": "of Holiness",
+    "level": 13,
+    "stats": {
+      "intelligence": {
+        "flat": 0,
+        "percent": 11
+      },
+      "critical_healing_value": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sapphire": 8
+    },
+    "id": 120
+  },
+  {
+    "name": "of Invisibility",
+    "level": 13,
+    "stats": {
+      "health": {
+        "flat": 27,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Cotton Wool": 1,
+      "Sapphire": 7
+    },
+    "id": 119
+  },
+  {
+    "name": "of the Rain",
+    "level": 13,
+    "stats": {
+      "health": {
+        "flat": 8,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sapphire": 4,
+      "Earth Mark": 4
+    },
+    "id": 49
+  },
+  {
+    "name": "of Triumph",
+    "level": 13,
+    "stats": {
+      "armour": {
+        "flat": 66,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Cotton Wool": 8
+    },
+    "id": 122
+  },
+  {
+    "name": "of Capriciousness",
+    "level": 14,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 8
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 10
+      }
+    },
+    "materials": {
+      "Fur": 6,
+      "Bone Splinter": 3
+    },
+    "id": 124
+  },
+  {
+    "name": "of Concealment",
+    "level": 14,
+    "stats": {
+      "strength": {
+        "flat": 1,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -1
+      },
+      "hardening_value": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 125
+  },
+  {
+    "name": "of Consecration",
+    "level": 14,
+    "stats": {
+      "intelligence": {
+        "flat": 2,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 24,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 6,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sapphire": 9
+    },
+    "id": 123
+  },
+  {
+    "name": "of Malediction",
+    "level": 14,
+    "stats": {
+      "constitution": {
+        "flat": 0,
+        "percent": 5
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 2
+      }
+    },
+    "materials": {
+      "Fur": 4,
+      "Sapphire": 5
+    },
+    "id": 39
+  },
+  {
+    "name": "of the Creature",
+    "level": 14,
+    "stats": {
+      "agility": {
+        "flat": 0,
+        "percent": 2
+      }
+    },
+    "materials": {},
+    "id": 41
+  },
+  {
+    "name": "of the Mountains",
+    "level": 14,
+    "stats": {
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bone Splinter": 5,
+      "Sapphire": 5
+    },
+    "id": 52
+  },
+  {
+    "name": "of the Woods",
+    "level": 14,
+    "stats": {
+      "damage": {
+        "flat": 1,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 3,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bone Splinter": 6,
+      "Gauze Strip": 2,
+      "Earth Mark": 1
+    },
+    "id": 50
+  },
+  {
+    "name": "of Trouble",
+    "level": 14,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 2
+      },
+      "charisma": {
+        "flat": -5,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 62
+  },
+  {
+    "name": "of Balance",
+    "level": 15,
+    "stats": {
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 2,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 2,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fur": 2,
+      "Bone Splinter": 2,
+      "Gauze Strip": 2,
+      "Sapphire": 2,
+      "Earth Mark": 2
+    },
+    "id": 38
+  },
+  {
+    "name": "of Conflict",
+    "level": 15,
+    "stats": {
+      "damage": {
+        "flat": 2,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 10,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 2
+      }
+    },
+    "materials": {
+      "Bone Splinter": 6,
+      "Gauze Strip": 3,
+      "Earth Mark": 1
+    },
+    "id": 20
+  },
+  {
+    "name": "of Confusion",
+    "level": 15,
+    "stats": {
+      "damage": {
+        "flat": -1,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 100,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": -2,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -1
+      }
+    },
+    "materials": {
+      "Bone Splinter": 3,
+      "Cotton Wool": 5,
+      "Gauze Strip": 1,
+      "Sapphire": 1
+    },
+    "id": 86
+  },
+  {
+    "name": "of Difficulty",
+    "level": 15,
+    "stats": {
+      "armour": {
+        "flat": 10,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": -1
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": -1
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -1
+      }
+    },
+    "materials": {},
+    "id": 19
+  },
+  {
+    "name": "of Failure",
+    "level": 15,
+    "stats": {
+      "damage": {
+        "flat": -5,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 10,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 60
+  },
+  {
+    "name": "of Greed",
+    "level": 15,
+    "stats": {
+      "dexterity": {
+        "flat": 0,
+        "percent": -5
+      }
+    },
+    "materials": {},
+    "id": 14
+  },
+  {
+    "name": "of Hesitation",
+    "level": 15,
+    "stats": {
+      "armour": {
+        "flat": 35,
+        "percent": 0
+      },
+      "agility": {
+        "flat": -2,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fur": 2,
+      "Cotton Wool": 5,
+      "Earth Mark": 2
+    },
+    "id": 79
+  },
+  {
+    "name": "of Hindrance",
+    "level": 15,
+    "stats": {
+      "armour": {
+        "flat": 20,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": -2,
+        "percent": 0
+      },
+      "agility": {
+        "flat": -2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Cotton Wool": 4,
+      "Gauze Strip": 3,
+      "Earth Mark": 3
+    },
+    "id": 88
+  },
+  {
+    "name": "of Honour",
+    "level": 15,
+    "stats": {
+      "constitution": {
+        "flat": 0,
+        "percent": 1
+      },
+      "charisma": {
+        "flat": 5,
+        "percent": 15
+      }
+    },
+    "materials": {
+      "Fur": 9,
+      "Sapphire": 1
+    },
+    "id": 35
+  },
+  {
+    "name": "of Incompetence",
+    "level": 15,
+    "stats": {
+      "dexterity": {
+        "flat": -2,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 68
+  },
+  {
+    "name": "of Inevitability",
+    "level": 15,
+    "stats": {
+      "armour": {
+        "flat": 93,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 11
+      }
+    },
+    "materials": {
+      "Bone Splinter": 3,
+      "Cotton Wool": 6
+    },
+    "id": 128
+  },
+  {
+    "name": "of Insult",
+    "level": 15,
+    "stats": {
+      "damage": {
+        "flat": 1,
+        "percent": 0
+      },
+      "health": {
+        "flat": 20,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 2
+      },
+      "charisma": {
+        "flat": -2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fur": 1,
+      "Bone Splinter": 6,
+      "Gauze Strip": 1,
+      "Sapphire": 1
+    },
+    "id": 84
+  },
+  {
+    "name": "of Learning",
+    "level": 15,
+    "stats": {
+      "damage": {
+        "flat": 1,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 40,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 4,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fur": 1,
+      "Bone Splinter": 4,
+      "Cotton Wool": 3,
+      "Sapphire": 1
+    },
+    "id": 81
+  },
+  {
+    "name": "of Madness",
+    "level": 15,
+    "stats": {
+      "health": {
+        "flat": 2,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 3,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Gauze Strip": 3,
+      "Sapphire": 3,
+      "Earth Mark": 4
+    },
+    "id": 29
+  },
+  {
+    "name": "of Magic",
+    "level": 15,
+    "stats": {
+      "dexterity": {
+        "flat": 10,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 10
+      }
+    },
+    "materials": {
+      "Fur": 5,
+      "Gauze Strip": 4
+    },
+    "id": 26
+  },
+  {
+    "name": "of Magnitude",
+    "level": 15,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 3
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 5
+      }
+    },
+    "materials": {
+      "Fur": 7,
+      "Bone Splinter": 2
+    },
+    "id": 67
+  },
+  {
+    "name": "of Melting",
+    "level": 15,
+    "stats": {
+      "strength": {
+        "flat": 1,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": -2,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 1,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 8
+      }
+    },
+    "materials": {
+      "Fur": 7,
+      "Bone Splinter": 1,
+      "Gauze Strip": 1,
+      "Earth Mark": 1
+    },
+    "id": 127
+  },
+  {
+    "name": "of Mourning",
+    "level": 15,
+    "stats": {
+      "health": {
+        "flat": 100,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": -4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sapphire": 9
+    },
+    "id": 69
+  },
+  {
+    "name": "of Pride",
+    "level": 15,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": -5
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 5
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 5
+      }
+    },
+    "materials": {
+      "Fur": 4,
+      "Bone Splinter": 2,
+      "Sapphire": 2
+    },
+    "id": 13
+  },
+  {
+    "name": "of Satisfaction",
+    "level": 15,
+    "stats": {
+      "damage": {
+        "flat": 2,
+        "percent": 0
+      },
+      "health": {
+        "flat": 20,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bone Splinter": 8,
+      "Sapphire": 1
+    },
+    "id": 93
+  },
+  {
+    "name": "of Spirituality",
+    "level": 15,
+    "stats": {
+      "constitution": {
+        "flat": 0,
+        "percent": -13
+      },
+      "healing": {
+        "flat": 32,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 6,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sapphire": 9
+    },
+    "id": 126
+  },
+  {
+    "name": "of Success",
+    "level": 15,
+    "stats": {
+      "damage": {
+        "flat": 2,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bone Splinter": 9
+    },
+    "id": 61
+  },
+  {
+    "name": "of Suspicion",
+    "level": 15,
+    "stats": {
+      "charisma": {
+        "flat": 0,
+        "percent": -4
+      }
+    },
+    "materials": {},
+    "id": 95
+  },
+  {
+    "name": "of Vigour",
+    "level": 15,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 10
+      }
+    },
+    "materials": {
+      "Bone Splinter": 9
+    },
+    "id": 4
+  },
+  {
+    "name": "of Emasculation",
+    "level": 16,
+    "stats": {
+      "intelligence": {
+        "flat": 0,
+        "percent": 15
+      }
+    },
+    "materials": {
+      "Sapphire": 10
+    },
+    "id": 129
+  },
+  {
+    "name": "of Generosity",
+    "level": 16,
+    "stats": {
+      "strength": {
+        "flat": 5,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 5
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 5
+      }
+    },
+    "materials": {
+      "Fur": 4,
+      "Bone Splinter": 4,
+      "Sapphire": 2
+    },
+    "id": 72
+  },
+  {
+    "name": "of Martial Arts",
+    "level": 16,
+    "stats": {
+      "strength": {
+        "flat": 1,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 10
+      },
+      "critical_attack_value": {
+        "flat": 7,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fur": 2,
+      "Bone Splinter": 1,
+      "Gauze Strip": 8
+    },
+    "id": 130
+  },
+  {
+    "name": "of Ordinance",
+    "level": 16,
+    "stats": {
+      "intelligence": {
+        "flat": 0,
+        "percent": 11
+      },
+      "healing": {
+        "flat": 32,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sapphire": 10
+    },
+    "id": 132
+  },
+  {
+    "name": "of Pain",
+    "level": 16,
+    "stats": {
+      "damage": {
+        "flat": 1,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 5,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 20
+      }
+    },
+    "materials": {
+      "Bone Splinter": 4,
+      "Earth Mark": 6
+    },
+    "id": 3
+  },
+  {
+    "name": "of Reversion",
+    "level": 16,
+    "stats": {
+      "armour": {
+        "flat": 80,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Cotton Wool": 10
+    },
+    "id": 131
+  },
+  {
+    "name": "of Warning",
+    "level": 16,
+    "stats": {
+      "damage": {
+        "flat": 1,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 25,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bone Splinter": 6,
+      "Cotton Wool": 2,
+      "Gauze Strip": 2
+    },
+    "id": 73
+  },
+  {
+    "name": "of Demolition",
+    "level": 17,
+    "stats": {
+      "charisma": {
+        "flat": 2,
+        "percent": 11
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -1
+      },
+      "critical_attack_value": {
+        "flat": 5,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fur": 2,
+      "Gauze Strip": 7,
+      "Sapphire": 1
+    },
+    "id": 133
+  },
+  {
+    "name": "of Desperation",
+    "level": 17,
+    "stats": {
+      "constitution": {
+        "flat": 4,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fur": 4,
+      "Sapphire": 6
+    },
+    "id": 30
+  },
+  {
+    "name": "of Fairness",
+    "level": 17,
+    "stats": {
+      "constitution": {
+        "flat": 5,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 15
+      }
+    },
+    "materials": {
+      "Fur": 8,
+      "Sapphire": 2
+    },
+    "id": 71
+  },
+  {
+    "name": "of Self-Assurance",
+    "level": 17,
+    "stats": {
+      "strength": {
+        "flat": 2,
+        "percent": 13
+      }
+    },
+    "materials": {
+      "Bone Splinter": 10
+    },
+    "id": 134
+  },
+  {
+    "name": "of the Blessed",
+    "level": 17,
+    "stats": {
+      "damage": {
+        "flat": -1,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 1,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 28,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 5,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bone Splinter": 1,
+      "Sapphire": 9
+    },
+    "id": 135
+  },
+  {
+    "name": "of Arrogance",
+    "level": 18,
+    "stats": {
+      "health": {
+        "flat": 100,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -5
+      }
+    },
+    "materials": {},
+    "id": 64
+  },
+  {
+    "name": "of Attrition",
+    "level": 18,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 17
+      },
+      "charisma": {
+        "flat": -2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fur": 2,
+      "Bone Splinter": 9
+    },
+    "id": 137
+  },
+  {
+    "name": "of Belief",
+    "level": 18,
+    "stats": {
+      "armour": {
+        "flat": 100,
+        "percent": 0
+      },
+      "health": {
+        "flat": 100,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 20
+      }
+    },
+    "materials": {
+      "Fur": 6,
+      "Cotton Wool": 4,
+      "Sapphire": 1
+    },
+    "id": 97
+  },
+  {
+    "name": "of Ceremony",
+    "level": 18,
+    "stats": {
+      "intelligence": {
+        "flat": 2,
+        "percent": 11
+      },
+      "healing": {
+        "flat": 36,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sapphire": 11
+    },
+    "id": 138
+  },
+  {
+    "name": "of Distraction",
+    "level": 18,
+    "stats": {
+      "dexterity": {
+        "flat": 3,
+        "percent": 10
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 10
+      }
+    },
+    "materials": {
+      "Gauze Strip": 6,
+      "Earth Mark": 5
+    },
+    "id": 37
+  },
+  {
+    "name": "of Haughtiness",
+    "level": 18,
+    "stats": {
+      "damage": {
+        "flat": -2,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": -1
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 15
+      }
+    },
+    "materials": {
+      "Bone Splinter": 6,
+      "Fur": 5
+    },
+    "id": 59
+  },
+  {
+    "name": "of Meat",
+    "level": 18,
+    "stats": {
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": -2,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 12
+      },
+      "critical_attack_value": {
+        "flat": 5,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fur": 2,
+      "Bone Splinter": 1,
+      "Gauze Strip": 8,
+      "Sapphire": 1
+    },
+    "id": 136
+  },
+  {
+    "name": "of the Moon",
+    "level": 18,
+    "stats": {
+      "health": {
+        "flat": 10,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 4,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 2
+      }
+    },
+    "materials": {
+      "Bone Splinter": 5,
+      "Sapphire": 3,
+      "Earth Mark": 3
+    },
+    "id": 47
+  },
+  {
+    "name": "of Brutality",
+    "level": 19,
+    "stats": {
+      "damage": {
+        "flat": 3,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 6,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bone Splinter": 12
+    },
+    "id": 31
+  },
+  {
+    "name": "of Chakra",
+    "level": 19,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 14
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 13
+      }
+    },
+    "materials": {
+      "Fur": 8,
+      "Bone Splinter": 4
+    },
+    "id": 142
+  },
+  {
+    "name": "of Haste",
+    "level": 19,
+    "stats": {
+      "dexterity": {
+        "flat": 0,
+        "percent": 2
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 10
+      }
+    },
+    "materials": {
+      "Gauze Strip": 2,
+      "Earth Mark": 10
+    },
+    "id": 42
+  },
+  {
+    "name": "of Inadequacy",
+    "level": 19,
+    "stats": {
+      "health": {
+        "flat": 46,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 140
+  },
+  {
+    "name": "of Nostalgia",
+    "level": 19,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 16
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 13
+      }
+    },
+    "materials": {
+      "Bone Splinter": 5,
+      "Earth Mark": 7
+    },
+    "id": 139
+  },
+  {
+    "name": "of Religiousness",
+    "level": 19,
+    "stats": {
+      "intelligence": {
+        "flat": 1,
+        "percent": 13
+      },
+      "healing": {
+        "flat": 44,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 6,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sapphire": 12
+    },
+    "id": 141
+  },
+  {
+    "name": "of Apprenticeship",
+    "level": 20,
+    "stats": {
+      "damage": {
+        "flat": 3,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Scorpion Poison": 11,
+      "Stone of Fortune": 1
+    },
+    "id": 63
+  },
+  {
+    "name": "of Assassination",
+    "level": 20,
+    "stats": {
+      "damage": {
+        "flat": 4,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 4,
+        "percent": 2
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 4
+      }
+    },
+    "materials": {
+      "Stone of Fortune": 1,
+      "Scorpion Poison": 9,
+      "Silver": 1
+    },
+    "id": 34
+  },
+  {
+    "name": "of Battle",
+    "level": 20,
+    "stats": {
+      "strength": {
+        "flat": 4,
+        "percent": 5
+      }
+    },
+    "materials": {
+      "Scorpion Poison": 12
+    },
+    "id": 33
+  },
+  {
+    "name": "of Cleverness",
+    "level": 20,
+    "stats": {
+      "intelligence": {
+        "flat": 0,
+        "percent": 12
+      },
+      "healing": {
+        "flat": 36,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 12
+    },
+    "id": 144
+  },
+  {
+    "name": "of Courage",
+    "level": 20,
+    "stats": {
+      "health": {
+        "flat": 50,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 5,
+        "percent": 20
+      }
+    },
+    "materials": {
+      "Amber": 1,
+      "Aquamarine": 11
+    },
+    "id": 66
+  },
+  {
+    "name": "of Diligence",
+    "level": 20,
+    "stats": {
+      "health": {
+        "flat": 20,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 20
+      }
+    },
+    "materials": {
+      "Amber": 1,
+      "Aquamarine": 11
+    },
+    "id": 44
+  },
+  {
+    "name": "of Endurance",
+    "level": 20,
+    "stats": {
+      "armour": {
+        "flat": 30,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 3
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 15
+      }
+    },
+    "materials": {
+      "Amber": 7,
+      "Scorpion Poison": 1,
+      "Antidote": 4
+    },
+    "id": 32
+  },
+  {
+    "name": "of Favour",
+    "level": 20,
+    "stats": {
+      "armour": {
+        "flat": 100,
+        "percent": 0
+      },
+      "health": {
+        "flat": 20,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 5,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 2
+      }
+    },
+    "materials": {
+      "Amber": 3,
+      "Aquamarine": 1,
+      "Antidote": 7
+    },
+    "id": 78
+  },
+  {
+    "name": "of Harmony",
+    "level": 20,
+    "stats": {
+      "constitution": {
+        "flat": 0,
+        "percent": 20
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 20
+      }
+    },
+    "materials": {
+      "Amber": 4,
+      "Aquamarine": 8
+    },
+    "id": 70
+  },
+  {
+    "name": "of Health",
+    "level": 20,
+    "stats": {
+      "armour": {
+        "flat": 10,
+        "percent": 0
+      },
+      "health": {
+        "flat": 30,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 2
+      }
+    },
+    "materials": {
+      "Amber": 9,
+      "Antidote": 3
+    },
+    "id": 15
+  },
+  {
+    "name": "of Illusion",
+    "level": 20,
+    "stats": {
+      "health": {
+        "flat": 100,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 2
+      },
+      "agility": {
+        "flat": 4,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 4,
+      "Aquamarine": 3,
+      "Stone of Fortune": 2,
+      "Silver": 3
+    },
+    "id": 74
+  },
+  {
+    "name": "of Independence",
+    "level": 20,
+    "stats": {
+      "armour": {
+        "flat": 100,
+        "percent": 0
+      },
+      "health": {
+        "flat": 40,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 2,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 3,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 3,
+      "Stone of Fortune": 1,
+      "Antidote": 7,
+      "Silver": 1
+    },
+    "id": 80
+  },
+  {
+    "name": "of Magnificence",
+    "level": 20,
+    "stats": {
+      "armour": {
+        "flat": 60,
+        "percent": 0
+      },
+      "health": {
+        "flat": 20,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 4,
+        "percent": 2
+      }
+    },
+    "materials": {
+      "Amber": 2,
+      "Aquamarine": 4,
+      "Antidote": 6
+    },
+    "id": 82
+  },
+  {
+    "name": "of Obsession",
+    "level": 20,
+    "stats": {
+      "dexterity": {
+        "flat": 0,
+        "percent": 2
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -5
+      }
+    },
+    "materials": {},
+    "id": 27
+  },
+  {
+    "name": "of Peace",
+    "level": 20,
+    "stats": {
+      "constitution": {
+        "flat": 0,
+        "percent": 10
+      }
+    },
+    "materials": {
+      "Amber": 12
+    },
+    "id": 8
+  },
+  {
+    "name": "of Perdition",
+    "level": 20,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 17
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 18
+      }
+    },
+    "materials": {
+      "Scorpion Poison": 4,
+      "Silver": 8
+    },
+    "id": 145
+  },
+  {
+    "name": "of Poison",
+    "level": 20,
+    "stats": {
+      "damage": {
+        "flat": 3,
+        "percent": 0
+      },
+      "health": {
+        "flat": 30,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 1,
+      "Stone of Fortune": 1,
+      "Scorpion Poison": 10
+    },
+    "id": 87
+  },
+  {
+    "name": "of Power",
+    "level": 20,
+    "stats": {
+      "armour": {
+        "flat": 10,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 10,
+        "percent": 5
+      }
+    },
+    "materials": {
+      "Scorpion Poison": 11,
+      "Antidote": 1
+    },
+    "id": 9
+  },
+  {
+    "name": "of Retreat",
+    "level": 20,
+    "stats": {
+      "armour": {
+        "flat": 200,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Antidote": 11,
+      "Silver": 1
+    },
+    "id": 92
+  },
+  {
+    "name": "of Return",
+    "level": 20,
+    "stats": {
+      "health": {
+        "flat": 200,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 5,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 12
+    },
+    "id": 91
+  },
+  {
+    "name": "of Revenge",
+    "level": 20,
+    "stats": {
+      "strength": {
+        "flat": 10,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Scorpion Poison": 12
+    },
+    "id": 12
+  },
+  {
+    "name": "of Silence",
+    "level": 20,
+    "stats": {
+      "dexterity": {
+        "flat": 0,
+        "percent": 20
+      }
+    },
+    "materials": {
+      "Stone of Fortune": 12
+    },
+    "id": 89
+  },
+  {
+    "name": "of Terror",
+    "level": 20,
+    "stats": {
+      "armour": {
+        "flat": 100,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 10,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 5,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 2,
+      "Scorpion Poison": 4,
+      "Antidote": 6
+    },
+    "id": 58
+  },
+  {
+    "name": "of the Moment",
+    "level": 20,
+    "stats": {
+      "armour": {
+        "flat": 115,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Antidote": 12
+    },
+    "id": 143
+  },
+  {
+    "name": "of Violence",
+    "level": 20,
+    "stats": {
+      "armour": {
+        "flat": 40,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 5,
+        "percent": 2
+      }
+    },
+    "materials": {
+      "Scorpion Poison": 6,
+      "Antidote": 6
+    },
+    "id": 65
+  },
+  {
+    "name": "of Delicacy",
+    "level": 21,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": -4
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 20
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 20
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 20
+      }
+    },
+    "materials": {
+      "Amber": 3,
+      "Stone of Fortune": 4,
+      "Scorpion Poison": 1,
+      "Silver": 5
+    },
+    "id": 96
+  },
+  {
+    "name": "of Evasion",
+    "level": 21,
+    "stats": {
+      "health": {
+        "flat": 46,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 8,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 18,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 1,
+      "Aquamarine": 3,
+      "Silver": 10
+    },
+    "id": 146
+  },
+  {
+    "name": "of Masculinity",
+    "level": 21,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 15
+      },
+      "dexterity": {
+        "flat": 3,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": -3,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 2,
+      "Aquamarine": 1,
+      "Stone of Fortune": 2,
+      "Scorpion Poison": 7
+    },
+    "id": 148
+  },
+  {
+    "name": "of Mystery",
+    "level": 21,
+    "stats": {
+      "damage": {
+        "flat": 1,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Scorpion Poison": 13
+    },
+    "id": 83
+  },
+  {
+    "name": "of Sacrament",
+    "level": 21,
+    "stats": {
+      "damage": {
+        "flat": -2,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 2,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 44,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 6,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 11,
+      "Scorpion Poison": 2
+    },
+    "id": 147
+  },
+  {
+    "name": "of Security",
+    "level": 21,
+    "stats": {
+      "armour": {
+        "flat": 100,
+        "percent": 0
+      },
+      "health": {
+        "flat": 50,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 2,
+      "Antidote": 11
+    },
+    "id": 94
+  },
+  {
+    "name": "of Boost",
+    "level": 22,
+    "stats": {
+      "damage": {
+        "flat": 1,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 40,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Antidote": 4,
+      "Scorpion Poison": 9
+    },
+    "id": 90
+  },
+  {
+    "name": "of Division",
+    "level": 22,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 19
+      },
+      "agility": {
+        "flat": 2,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": -2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 2,
+      "Scorpion Poison": 10,
+      "Silver": 2
+    },
+    "id": 151
+  },
+  {
+    "name": "of Light",
+    "level": 22,
+    "stats": {
+      "charisma": {
+        "flat": 0,
+        "percent": 20
+      }
+    },
+    "materials": {
+      "Aquamarine": 13
+    },
+    "id": 24
+  },
+  {
+    "name": "of Pandemic",
+    "level": 22,
+    "stats": {
+      "agility": {
+        "flat": 0,
+        "percent": -16
+      },
+      "intelligence": {
+        "flat": 3,
+        "percent": 13
+      },
+      "critical_healing_value": {
+        "flat": 9,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 10,
+      "Silver": 3
+    },
+    "id": 150
+  },
+  {
+    "name": "of the Parade",
+    "level": 22,
+    "stats": {
+      "health": {
+        "flat": 55,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 7,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 24,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 1,
+      "Aquamarine": 4,
+      "Scorpion Poison": 1,
+      "Silver": 8
+    },
+    "id": 149
+  },
+  {
+    "name": "of the Sun",
+    "level": 22,
+    "stats": {
+      "health": {
+        "flat": 100,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 20
+      }
+    },
+    "materials": {
+      "Amber": 2,
+      "Aquamarine": 11
+    },
+    "id": 46
+  },
+  {
+    "name": "of the Victim",
+    "level": 22,
+    "stats": {
+      "damage": {
+        "flat": -1,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 5
+      },
+      "charisma": {
+        "flat": 5,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 2,
+      "Aquamarine": 4,
+      "Scorpion Poison": 7
+    },
+    "id": 75
+  },
+  {
+    "name": "of Tightrope Walk",
+    "level": 22,
+    "stats": {
+      "armour": {
+        "flat": 130,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 18
+      }
+    },
+    "materials": {
+      "Scorpion Poison": 5,
+      "Antidote": 8
+    },
+    "id": 152
+  },
+  {
+    "name": "of Darkness",
+    "level": 23,
+    "stats": {
+      "constitution": {
+        "flat": 5,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -5
+      }
+    },
+    "materials": {},
+    "id": 45
+  },
+  {
+    "name": "of Inspiration",
+    "level": 23,
+    "stats": {
+      "intelligence": {
+        "flat": 0,
+        "percent": 15
+      },
+      "healing": {
+        "flat": 48,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 14
+    },
+    "id": 153
+  },
+  {
+    "name": "of Merit",
+    "level": 23,
+    "stats": {
+      "strength": {
+        "flat": 3,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 19
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -2
+      }
+    },
+    "materials": {
+      "Amber": 4,
+      "Aquamarine": 9,
+      "Scorpion Poison": 1
+    },
+    "id": 154
+  },
+  {
+    "name": "of Self-Discipline",
+    "level": 23,
+    "stats": {
+      "armour": {
+        "flat": 132,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 8,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Antidote": 14
+    },
+    "id": 155
+  },
+  {
+    "name": "of the Cursed",
+    "level": 23,
+    "stats": {
+      "armour": {
+        "flat": 100,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 2
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -1
+      }
+    },
+    "materials": {
+      "Amber": 1,
+      "Aquamarine": 1,
+      "Antidote": 12
+    },
+    "id": 56
+  },
+  {
+    "name": "of Corniness",
+    "level": 24,
+    "stats": {
+      "armour": {
+        "flat": 125,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Antidote": 14
+    },
+    "id": 158
+  },
+  {
+    "name": "of Fragmentation",
+    "level": 24,
+    "stats": {
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -14
+      },
+      "charisma": {
+        "flat": 3,
+        "percent": 17
+      },
+      "critical_attack_value": {
+        "flat": 11,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 1,
+      "Aquamarine": 2,
+      "Stone of Fortune": 11,
+      "Scorpion Poison": 1
+    },
+    "id": 157
+  },
+  {
+    "name": "of Virtuousness",
+    "level": 24,
+    "stats": {
+      "intelligence": {
+        "flat": 0,
+        "percent": 18
+      },
+      "healing": {
+        "flat": 44,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 14
+    },
+    "id": 156
+  },
+  {
+    "name": "of Corrosion",
+    "level": 25,
+    "stats": {
+      "strength": {
+        "flat": 3,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 22
+      },
+      "constitution": {
+        "flat": -3,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 1,
+      "Scorpion Poison": 1,
+      "Silver": 12
+    },
+    "id": 160
+  },
+  {
+    "name": "of Hate",
+    "level": 25,
+    "stats": {
+      "damage": {
+        "flat": 2,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Scorpion Poison": 15
+    },
+    "id": 1
+  },
+  {
+    "name": "of Ignorance",
+    "level": 25,
+    "stats": {
+      "armour": {
+        "flat": 125,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 8,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Antidote": 15
+    },
+    "id": 161
+  },
+  {
+    "name": "of Life",
+    "level": 25,
+    "stats": {
+      "constitution": {
+        "flat": 0,
+        "percent": 10
+      }
+    },
+    "materials": {
+      "Amber": 15
+    },
+    "id": 23
+  },
+  {
+    "name": "of Passion",
+    "level": 25,
+    "stats": {
+      "damage": {
+        "flat": 1,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 50,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 5,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Stone of Fortune": 3,
+      "Scorpion Poison": 7,
+      "Antidote": 5
+    },
+    "id": 85
+  },
+  {
+    "name": "of Protection",
+    "level": 25,
+    "stats": {
+      "armour": {
+        "flat": 150,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 2
+      }
+    },
+    "materials": {
+      "Amber": 1,
+      "Antidote": 14
+    },
+    "id": 36
+  },
+  {
+    "name": "of Purity",
+    "level": 25,
+    "stats": {
+      "charisma": {
+        "flat": 0,
+        "percent": -21
+      },
+      "intelligence": {
+        "flat": 2,
+        "percent": 16
+      },
+      "healing": {
+        "flat": 40,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 11,
+      "Aquamarine": 4
+    },
+    "id": 159
+  },
+  {
+    "name": "of Riot",
+    "level": 25,
+    "stats": {
+      "damage": {
+        "flat": 2,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 100,
+        "percent": 0
+      },
+      "health": {
+        "flat": 100,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 5,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 3,
+      "Aquamarine": 1,
+      "Scorpion Poison": 6,
+      "Antidote": 5
+    },
+    "id": 99
+  },
+  {
+    "name": "of Slaughtering",
+    "level": 25,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 20
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -5
+      }
+    },
+    "materials": {},
+    "id": 22
+  },
+  {
+    "name": "of Spiritual Superiority",
+    "level": 25,
+    "stats": {
+      "intelligence": {
+        "flat": 3,
+        "percent": 23
+      },
+      "healing": {
+        "flat": 56,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 15
+    },
+    "id": 162
+  },
+  {
+    "name": "of the Undead",
+    "level": 25,
+    "stats": {
+      "dexterity": {
+        "flat": 0,
+        "percent": 2
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 2
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -2
+      }
+    },
+    "materials": {
+      "Aquamarine": 5,
+      "Stone of Fortune": 4,
+      "Silver": 5
+    },
+    "id": 55
+  },
+  {
+    "name": "of Marriage",
+    "level": 26,
+    "stats": {
+      "health": {
+        "flat": 71,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 3,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 9,
+      "Scorpion Poison": 7
+    },
+    "id": 164
+  },
+  {
+    "name": "of Restitution",
+    "level": 26,
+    "stats": {
+      "intelligence": {
+        "flat": 0,
+        "percent": 17
+      },
+      "healing": {
+        "flat": 56,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 16
+    },
+    "id": 165
+  },
+  {
+    "name": "of Suffering",
+    "level": 26,
+    "stats": {
+      "agility": {
+        "flat": 0,
+        "percent": 21
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 17
+      }
+    },
+    "materials": {
+      "Aquamarine": 7,
+      "Silver": 9
+    },
+    "id": 163
+  },
+  {
+    "name": "of Concentration",
+    "level": 27,
+    "stats": {
+      "constitution": {
+        "flat": -4,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 19
+      },
+      "healing": {
+        "flat": 52,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 16
+    },
+    "id": 168
+  },
+  {
+    "name": "of Crime",
+    "level": 27,
+    "underworld": true,
+    "stats": {
+      "dexterity": {
+        "flat": 0,
+        "percent": -24
+      },
+      "agility": {
+        "flat": 3,
+        "percent": 25
+      }
+    },
+    "materials": {},
+    "id": 166
+  },
+  {
+    "name": "of Sacrifice",
+    "level": 27,
+    "stats": {
+      "armour": {
+        "flat": 124,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Antidote": 16
+    },
+    "id": 167
+  },
+  {
+    "name": "of Baptism",
+    "level": 28,
+    "stats": {
+      "intelligence": {
+        "flat": 0,
+        "percent": 16
+      },
+      "healing": {
+        "flat": 40,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 11,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 17
+    },
+    "id": 171
+  },
+  {
+    "name": "of Purposefulness",
+    "level": 28,
+    "stats": {
+      "health": {
+        "flat": 86,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 20
+      }
+    },
+    "materials": {
+      "Amber": 5,
+      "Scorpion Poison": 12
+    },
+    "id": 170
+  },
+  {
+    "name": "of Spreader",
+    "level": 28,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 19
+      },
+      "agility": {
+        "flat": 4,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 18
+      }
+    },
+    "materials": {
+      "Aquamarine": 10,
+      "Scorpion Poison": 6,
+      "Silver": 2
+    },
+    "id": 169
+  },
+  {
+    "name": "of the Amazons",
+    "level": 28,
+    "stats": {
+      "strength": {
+        "flat": 2,
+        "percent": 26
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 16
+      }
+    },
+    "materials": {
+      "Aquamarine": 9,
+      "Scorpion Poison": 9
+    },
+    "id": 172
+  },
+  {
+    "name": "of Expansion",
+    "level": 29,
+    "stats": {
+      "strength": {
+        "flat": 2,
+        "percent": 25
+      },
+      "agility": {
+        "flat": 3,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -2
+      }
+    },
+    "materials": {
+      "Amber": 6,
+      "Scorpion Poison": 9,
+      "Silver": 1
+    },
+    "id": 175
+  },
+  {
+    "name": "of Homunculus",
+    "level": 29,
+    "stats": {
+      "armour": {
+        "flat": 164,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Scorpion Poison": 1,
+      "Antidote": 16
+    },
+    "id": 173
+  },
+  {
+    "name": "of Knowledge",
+    "level": 29,
+    "stats": {
+      "intelligence": {
+        "flat": 0,
+        "percent": 18
+      },
+      "healing": {
+        "flat": 52,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amber": 17
+    },
+    "id": 174
+  },
+  {
+    "name": "of Antiquity",
+    "level": 30,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 27
+      },
+      "agility": {
+        "flat": 4,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 3,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Velvet": 2,
+      "Talisman of Power": 13,
+      "Platinum": 3
+    },
+    "id": 178
+  },
+  {
+    "name": "of Denomination",
+    "level": 30,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": -27
+      },
+      "intelligence": {
+        "flat": 3,
+        "percent": 23
+      },
+      "critical_healing_value": {
+        "flat": 12,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Talisman of Power": 3,
+      "Tincture of Enlightenment": 15
+    },
+    "id": 177
+  },
+  {
+    "name": "of Mercy",
+    "level": 30,
+    "stats": {
+      "strength": {
+        "flat": 2,
+        "percent": 18
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -2
+      }
+    },
+    "materials": {
+      "Talisman of Power": 9,
+      "Tincture of Enlightenment": 9
+    },
+    "id": 176
+  },
+  {
+    "name": "of Perfection",
+    "level": 30,
+    "stats": {
+      "dexterity": {
+        "flat": 0,
+        "percent": 10
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 10
+      }
+    },
+    "materials": {},
+    "id": 10
+  },
+  {
+    "name": "of Thorns",
+    "level": 30,
+    "stats": {
+      "armour": {
+        "flat": 100,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -1
+      }
+    },
+    "materials": {},
+    "id": 28
+  },
+  {
+    "name": "of War",
+    "level": 30,
+    "stats": {
+      "constitution": {
+        "flat": 0,
+        "percent": 5
+      }
+    },
+    "materials": {},
+    "id": 7
+  },
+  {
+    "name": "of Calling",
+    "level": 31,
+    "stats": {
+      "strength": {
+        "flat": 3,
+        "percent": 23
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -2
+      }
+    },
+    "materials": {
+      "Talisman of Power": 11,
+      "Tincture of Enlightenment": 8
+    },
+    "id": 179
+  },
+  {
+    "name": "of Mars",
+    "level": 31,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 23
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 28
+      }
+    },
+    "materials": {
+      "Poison Gland": 12,
+      "Talisman of Power": 7
+    },
+    "id": 181
+  },
+  {
+    "name": "of Prevention",
+    "level": 31,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 27
+      },
+      "block_value": {
+        "flat": 12,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 30,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Velvet": 4,
+      "Talisman of Power": 2,
+      "Platinum": 13
+    },
+    "id": 182
+  },
+  {
+    "name": "of Rigor Mortis",
+    "level": 31,
+    "stats": {
+      "intelligence": {
+        "flat": 3,
+        "percent": 19
+      },
+      "healing": {
+        "flat": 13,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Tincture of Enlightenment": 19
+    },
+    "id": 180
+  },
+  {
+    "name": "of Hypocrisy",
+    "level": 32,
+    "stats": {
+      "damage": {
+        "flat": -4,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 3,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 68,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Talisman of Power": 6,
+      "Tincture of Enlightenment": 13
+    },
+    "id": 183
+  },
+  {
+    "name": "of Orion",
+    "level": 32,
+    "stats": {
+      "health": {
+        "flat": 96,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Tincture of Enlightenment": 19
+    },
+    "id": 185
+  },
+  {
+    "name": "of Superiority",
+    "level": 32,
+    "stats": {
+      "agility": {
+        "flat": 0,
+        "percent": 27
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 22
+      }
+    },
+    "materials": {},
+    "id": 184
+  },
+  {
+    "name": "of Alleluia",
+    "level": 33,
+    "stats": {
+      "intelligence": {
+        "flat": 0,
+        "percent": 30
+      },
+      "healing": {
+        "flat": 48,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 12,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Tincture of Enlightenment": 20
+    },
+    "id": 186
+  },
+  {
+    "name": "of Elimination",
+    "level": 33,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 24
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 28
+      },
+      "charisma": {
+        "flat": 4,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 10,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Poison Gland": 17,
+      "Velvet": 1,
+      "Talisman of Power": 2
+    },
+    "id": 187
+  },
+  {
+    "name": "of Malice",
+    "level": 33,
+    "stats": {
+      "damage": {
+        "flat": 4,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 15
+      }
+    },
+    "materials": {
+      "Talisman of Power": 20
+    },
+    "id": 98
+  },
+  {
+    "name": "of Stamina",
+    "level": 33,
+    "stats": {
+      "health": {
+        "flat": 83,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Tincture of Enlightenment": 20
+    },
+    "id": 188
+  },
+  {
+    "name": "of Accuracy",
+    "level": 34,
+    "stats": {
+      "armour": {
+        "flat": 206,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Protection Rune": 20
+    },
+    "id": 191
+  },
+  {
+    "name": "of Aggression",
+    "level": 34,
+    "stats": {
+      "strength": {
+        "flat": 3,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 3,
+        "percent": 29
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -3
+      },
+      "critical_attack_value": {
+        "flat": 12,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Poison Gland": 18,
+      "Talisman of Power": 1,
+      "Tincture of Enlightenment": 2
+    },
+    "id": 190
+  },
+  {
+    "name": "of Recovery",
+    "level": 34,
+    "stats": {
+      "intelligence": {
+        "flat": 0,
+        "percent": 24
+      },
+      "healing": {
+        "flat": 72,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Tincture of Enlightenment": 20
+    },
+    "id": 189
+  },
+  {
+    "name": "of Regeneration",
+    "level": 34,
+    "stats": {
+      "strength": {
+        "flat": -4,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 3,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 56,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 9,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Talisman of Power": 1,
+      "Tincture of Enlightenment": 19
+    },
+    "id": 192
+  },
+  {
+    "name": "of Caesar",
+    "level": 35,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 3,
+        "percent": 24
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -3
+      }
+    },
+    "materials": {},
+    "id": 194
+  },
+  {
+    "name": "of Considerateness",
+    "level": 35,
+    "stats": {
+      "intelligence": {
+        "flat": 3,
+        "percent": 21
+      },
+      "healing": {
+        "flat": 80,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Tincture of Enlightenment": 21
+    },
+    "id": 195
+  },
+  {
+    "name": "of Heaven",
+    "level": 35,
+    "stats": {
+      "armour": {
+        "flat": 300,
+        "percent": 0
+      },
+      "health": {
+        "flat": 100,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 5
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 20
+      }
+    },
+    "materials": {
+      "Velvet": 7,
+      "Protection Rune": 12,
+      "Tincture of Enlightenment": 2
+    },
+    "id": 77
+  },
+  {
+    "name": "of Pressure",
+    "level": 35,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 31
+      },
+      "agility": {
+        "flat": 4,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 20
+      }
+    },
+    "materials": {
+      "Velvet": 11,
+      "Talisman of Power": 9,
+      "Platinum": 1
+    },
+    "id": 193
+  },
+  {
+    "name": "of the Damned",
+    "level": 35,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 5
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -2
+      }
+    },
+    "materials": {},
+    "id": 54
+  },
+  {
+    "name": "of Death",
+    "level": 36,
+    "stats": {
+      "strength": {
+        "flat": 4,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 5,
+        "percent": 28
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -3
+      },
+      "critical_attack_value": {
+        "flat": 16,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Poison Gland": 15,
+      "Velvet": 4,
+      "Talisman of Power": 1,
+      "Tincture of Enlightenment": 2
+    },
+    "id": 196
+  },
+  {
+    "name": "of Fatuity",
+    "level": 36,
+    "stats": {
+      "intelligence": {
+        "flat": 3,
+        "percent": 31
+      },
+      "critical_healing_value": {
+        "flat": 14,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Tincture of Enlightenment": 21
+    },
+    "id": 198
+  },
+  {
+    "name": "of Sickness",
+    "level": 36,
+    "stats": {
+      "armour": {
+        "flat": 203,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 3,
+        "percent": 32
+      }
+    },
+    "materials": {
+      "Protection Rune": 12,
+      "Talisman of Power": 9
+    },
+    "id": 197
+  },
+  {
+    "name": "of Benevolence",
+    "level": 37,
+    "stats": {
+      "charisma": {
+        "flat": -4,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 5,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 72,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Tincture of Enlightenment": 21,
+      "Velvet": 1
+    },
+    "id": 201
+  },
+  {
+    "name": "of Execution",
+    "level": 37,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 34
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 26
+      },
+      "critical_attack_value": {
+        "flat": 14,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 202
+  },
+  {
+    "name": "of the Flesh Wound",
+    "level": 37,
+    "stats": {
+      "strength": {
+        "flat": 3,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 4,
+        "percent": 30
+      },
+      "intelligence": {
+        "flat": -3,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Talisman of Power": 1,
+      "Tincture of Enlightenment": 1,
+      "Platinum": 19
+    },
+    "id": 199
+  },
+  {
+    "name": "of the Safe Parade",
+    "level": 37,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 26
+      },
+      "block_value": {
+        "flat": 13,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 14,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 38,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Velvet": 6,
+      "Protection Rune": 1,
+      "Talisman of Power": 2,
+      "Platinum": 14
+    },
+    "id": 200
+  },
+  {
+    "name": "of Freedom",
+    "level": 38,
+    "stats": {
+      "strength": {
+        "flat": 5,
+        "percent": 26
+      },
+      "agility": {
+        "flat": 3,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 28
+      }
+    },
+    "materials": {
+      "Velvet": 13,
+      "Talisman of Power": 9,
+      "Platinum": 1
+    },
+    "id": 205
+  },
+  {
+    "name": "of Healing",
+    "level": 38,
+    "stats": {
+      "intelligence": {
+        "flat": 0,
+        "percent": 31
+      },
+      "healing": {
+        "flat": 76,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 204
+  },
+  {
+    "name": "of Total Defence",
+    "level": 38,
+    "stats": {
+      "strength": {
+        "flat": 4,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -2
+      },
+      "block_value": {
+        "flat": 11,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 13,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 40,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Velvet": 7,
+      "Protection Rune": 1,
+      "Talisman of Power": 1,
+      "Tincture of Enlightenment": 2,
+      "Platinum": 14
+    },
+    "id": 203
+  },
+  {
+    "name": "of Blocking",
+    "level": 39,
+    "stats": {
+      "health": {
+        "flat": 80,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 4,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 17,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 44,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Velvet": 6,
+      "Talisman of Power": 1,
+      "Tincture of Enlightenment": 1,
+      "Platinum": 16
+    },
+    "id": 206
+  },
+  {
+    "name": "of Ingenuity",
+    "level": 39,
+    "stats": {
+      "intelligence": {
+        "flat": 5,
+        "percent": 32
+      },
+      "healing": {
+        "flat": 76,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Tincture of Enlightenment": 23
+    },
+    "id": 207
+  },
+  {
+    "name": "of the Critical Strike",
+    "level": 39,
+    "stats": {
+      "strength": {
+        "flat": 4,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 5,
+        "percent": 28
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -3
+      },
+      "critical_attack_value": {
+        "flat": 14,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Poison Gland": 16,
+      "Velvet": 5,
+      "Talisman of Power": 1,
+      "Tincture of Enlightenment": 2
+    },
+    "id": 208
+  },
+  {
+    "name": "of Hell",
+    "level": 40,
+    "stats": {
+      "damage": {
+        "flat": 5,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 200,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 2
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 15
+      }
+    },
+    "materials": {
+      "Diamond": 8,
+      "Totem of Healing": 2,
+      "Bronze": 14
+    },
+    "id": 76
+  },
+  {
+    "name": "of Retribution",
+    "level": 40,
+    "stats": {
+      "damage": {
+        "flat": 6,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 10,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 5,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bronze": 22,
+      "Quartz": 2
+    },
+    "id": 232
+  },
+  {
+    "name": "of the Vanquishers",
+    "level": 40,
+    "stats": {
+      "armour": {
+        "flat": 240,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 209
+  },
+  {
+    "name": "of Fire",
+    "level": 41,
+    "stats": {
+      "damage": {
+        "flat": 3,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 9,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 9,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 12,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 18,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Essence of Reaction": 1,
+      "Phial of Charisma": 1,
+      "Bronze": 3,
+      "Quartz": 19
+    },
+    "id": 234
+  },
+  {
+    "name": "of Insanity",
+    "level": 41,
+    "stats": {
+      "agility": {
+        "flat": 8,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 17,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 85,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 18,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Totem of Healing": 23,
+      "Essence of Reaction": 1
+    },
+    "id": 236
+  },
+  {
+    "name": "of Dominance",
+    "level": 42,
+    "stats": {
+      "damage": {
+        "flat": 4,
+        "percent": 0
+      },
+      "health": {
+        "flat": 250,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 15,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 10,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 10,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 20,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Totem of Healing": 1,
+      "Essence of Reaction": 13,
+      "Phial of Charisma": 2,
+      "Bronze": 4,
+      "Quartz": 6
+    },
+    "id": 239
+  },
+  {
+    "name": "of Ease",
+    "level": 43,
+    "stats": {
+      "damage": {
+        "flat": 2,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 200,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 20,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 20,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Diamond": 9,
+      "Essence of Reaction": 5,
+      "Bronze": 6,
+      "Quartz": 6
+    },
+    "id": 210
+  },
+  {
+    "name": "of Triviality",
+    "level": 43,
+    "stats": {
+      "strength": {
+        "flat": 15,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 15,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 15,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Totem of Healing": 7,
+      "Essence of Reaction": 6,
+      "Bronze": 7,
+      "Quartz": 7
+    },
+    "id": 218
+  },
+  {
+    "name": "of Hope",
+    "level": 44,
+    "stats": {
+      "damage": {
+        "flat": 6,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 13,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 13,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Totem of Healing": 4,
+      "Phial of Charisma": 4,
+      "Bronze": 18
+    },
+    "id": 221
+  },
+  {
+    "name": "of the Curse",
+    "level": 45,
+    "stats": {
+      "damage": {
+        "flat": 4,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 250,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 5,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 15,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 10,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Diamond": 9,
+      "Totem of Healing": 3,
+      "Phial of Charisma": 4,
+      "Bronze": 11
+    },
+    "id": 223
+  },
+  {
+    "name": "of Strength",
+    "level": 46,
+    "stats": {
+      "health": {
+        "flat": 300,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 25,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 20,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Totem of Healing": 1,
+      "Bronze": 3,
+      "Quartz": 23
+    },
+    "id": 230
+  },
+  {
+    "name": "of Promise",
+    "level": 47,
+    "stats": {
+      "damage": {
+        "flat": 2,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 200,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 5,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 5,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 10,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 5,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 25,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Diamond": 3,
+      "Totem of Healing": 1,
+      "Essence of Reaction": 22,
+      "Phial of Charisma": 1,
+      "Bronze": 2,
+      "Quartz": 1
+    },
+    "id": 220
+  },
+  {
+    "name": "of Earth",
+    "level": 48,
+    "stats": {
+      "damage": {
+        "flat": 5,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 300,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 15,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 8,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 30,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 50,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Diamond": 3,
+      "Totem of Healing": 1,
+      "Essence of Reaction": 17,
+      "Phial of Charisma": 4,
+      "Bronze": 4
+    },
+    "id": 215
+  },
+  {
+    "name": "of Truth",
+    "level": 48,
+    "stats": {
+      "agility": {
+        "flat": 8,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 23,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 90,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Totem of Healing": 27,
+      "Essence of Reaction": 1
+    },
+    "id": 222
+  },
+  {
+    "name": "of Rivalry",
+    "level": 49,
+    "stats": {
+      "damage": {
+        "flat": 3,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 200,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 5,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Diamond": 11,
+      "Totem of Healing": 2,
+      "Phial of Charisma": 5,
+      "Bronze": 11
+    },
+    "id": 229
+  },
+  {
+    "name": "of Love",
+    "level": 50,
+    "stats": {
+      "intelligence": {
+        "flat": 20,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 100,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 25,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Totem of Healing": 30
+    },
+    "id": 224
+  },
+  {
+    "name": "of the Dragon",
+    "level": 50,
+    "stats": {
+      "damage": {
+        "flat": 7,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 15,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 15,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 5,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Essence of Reaction": 4,
+      "Phial of Charisma": 1,
+      "Bronze": 20,
+      "Quartz": 4
+    },
+    "id": 237
+  },
+  {
+    "name": "of Cold",
+    "level": 51,
+    "underworld": true,
+    "stats": {
+      "health": {
+        "flat": 411,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 21,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 115,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 28,
+      "Hellstone": 2
+    },
+    "id": 241
+  },
+  {
+    "name": "of the Elysian Fields",
+    "level": 51,
+    "stats": {
+      "armour": {
+        "flat": 400,
+        "percent": 0
+      },
+      "health": {
+        "flat": -306,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 8,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": -24,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Diamond": 18,
+      "Totem of Healing": 4,
+      "Essence of Reaction": 2,
+      "Phial of Charisma": 7
+    },
+    "id": 240
+  },
+  {
+    "name": "of Despair",
+    "level": 52,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 35
+      },
+      "dexterity": {
+        "flat": 37,
+        "percent": 22
+      },
+      "charisma": {
+        "flat": 23,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 17,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hellstone": 8,
+      "Jasper": 10,
+      "Shadow Rune": 13
+    },
+    "id": 246
+  },
+  {
+    "name": "of Gloom",
+    "level": 52,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": 7,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 368,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 10,
+        "percent": 25
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 17
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 35
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -15
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 2,
+      "Cerberus' Pelt": 8,
+      "Cuprit": 4,
+      "Hellstone": 15,
+      "Shadow Rune": 2
+    },
+    "id": 243
+  },
+  {
+    "name": "of Heat",
+    "level": 52,
+    "underworld": true,
+    "stats": {
+      "armour": {
+        "flat": 300,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": -22
+      },
+      "charisma": {
+        "flat": 18,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 140,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 21,
+      "Cerberus' Pelt": 5,
+      "Hellstone": 3,
+      "Jasper": 2
+    },
+    "id": 242
+  },
+  {
+    "name": "of Misery",
+    "level": 52,
+    "underworld": true,
+    "stats": {
+      "armour": {
+        "flat": 389,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 19,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 25,
+        "percent": -35
+      }
+    },
+    "materials": {
+      "Cerberus' Pelt": 13,
+      "Hellstone": 4,
+      "Jasper": 13
+    },
+    "id": 245
+  },
+  {
+    "name": "of Qualm",
+    "level": 52,
+    "underworld": true,
+    "stats": {
+      "health": {
+        "flat": 353,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": -35
+      },
+      "dexterity": {
+        "flat": 38,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 12,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 2,
+      "Hellstone": 5,
+      "Shadow Rune": 23
+    },
+    "id": 244
+  },
+  {
+    "name": "of Dusk",
+    "level": 53,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 24,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 5
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 5
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 4,
+      "Hellstone": 22,
+      "Jasper": 5
+    },
+    "id": 247
+  },
+  {
+    "name": "of Dolour",
+    "level": 54,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 10,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 19,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 19
+      },
+      "healing": {
+        "flat": 132,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 12,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 18,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 24,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 16,
+      "Cerberus' Pelt": 1,
+      "Hellstone": 1,
+      "Jasper": 3,
+      "Shadow Rune": 12
+    },
+    "id": 248
+  },
+  {
+    "name": "of Night",
+    "level": 54,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 23,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 13,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hellstone": 5,
+      "Shadow Rune": 27
+    },
+    "id": 250
+  },
+  {
+    "name": "of Shrieks",
+    "level": 54,
+    "stats": {
+      "healing": {
+        "flat": 108,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 32
+    },
+    "id": 249
+  },
+  {
+    "name": "of the Phantom",
+    "level": 54,
+    "underworld": true,
+    "stats": {
+      "health": {
+        "flat": 321,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 25
+      },
+      "constitution": {
+        "flat": 6,
+        "percent": -5
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 15,
+      "Hellstone": 17
+    },
+    "id": 252
+  },
+  {
+    "name": "of the Spirit",
+    "level": 54,
+    "stats": {
+      "agility": {
+        "flat": 8,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 14
+      },
+      "threat": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Cuprit": 5,
+      "Jasper": 27
+    },
+    "id": 251
+  },
+  {
+    "name": "of Acheron",
+    "level": 55,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 22,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 31
+      },
+      "constitution": {
+        "flat": -10,
+        "percent": 5
+      },
+      "intelligence": {
+        "flat": 25,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 14,
+      "Cuprit": 10,
+      "Hellstone": 8
+    },
+    "id": 258
+  },
+  {
+    "name": "of Judgement",
+    "level": 55,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 10,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 15,
+        "percent": 35
+      },
+      "constitution": {
+        "flat": -15,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 18,
+        "percent": 15
+      },
+      "healing": {
+        "flat": 133,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 22,
+      "Hellstone": 1,
+      "Jasper": 4,
+      "Shadow Rune": 6
+    },
+    "id": 254
+  },
+  {
+    "name": "of Mercury",
+    "level": 55,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": -3,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 8,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 16,
+        "percent": 19
+      },
+      "block_value": {
+        "flat": 31,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 3,
+      "Cuprit": 27,
+      "Hellstone": 3
+    },
+    "id": 256
+  },
+  {
+    "name": "of Solitude",
+    "level": 55,
+    "stats": {
+      "armour": {
+        "flat": 400,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 40
+      },
+      "healing": {
+        "flat": 105,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Diamond": 9,
+      "Totem of Healing": 24
+    },
+    "id": 253
+  },
+  {
+    "name": "of the Behemoth",
+    "level": 55,
+    "underworld": true,
+    "stats": {
+      "health": {
+        "flat": 413,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 33
+      },
+      "constitution": {
+        "flat": 8,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 28,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 8,
+      "Hellstone": 11,
+      "Jasper": 13
+    },
+    "id": 259
+  },
+  {
+    "name": "of the Shadows",
+    "level": 55,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": 4,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 345,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 24
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 7,
+      "Cerberus' Pelt": 15,
+      "Hellstone": 11
+    },
+    "id": 255
+  },
+  {
+    "name": "of the Soul",
+    "level": 55,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 19,
+        "percent": 31
+      },
+      "charisma": {
+        "flat": -13,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hellstone": 26,
+      "Jasper": 7
+    },
+    "id": 257
+  },
+  {
+    "name": "of Cerberus",
+    "level": 56,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 10,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hellstone": 33
+    },
+    "id": 261
+  },
+  {
+    "name": "of Demons",
+    "level": 56,
+    "underworld": true,
+    "stats": {
+      "health": {
+        "flat": 347,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 18,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 23
+      },
+      "charisma": {
+        "flat": 25,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 6,
+      "Cuprit": 9,
+      "Hellstone": 8,
+      "Jasper": 10
+    },
+    "id": 266
+  },
+  {
+    "name": "of Stone",
+    "level": 56,
+    "underworld": true,
+    "stats": {
+      "dexterity": {
+        "flat": 0,
+        "percent": 17
+      },
+      "agility": {
+        "flat": 18,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Cuprit": 16,
+      "Shadow Rune": 17
+    },
+    "id": 265
+  },
+  {
+    "name": "of Tartarus",
+    "level": 56,
+    "underworld": true,
+    "stats": {
+      "constitution": {
+        "flat": -11,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 33
+    },
+    "id": 263
+  },
+  {
+    "name": "of the Hydra",
+    "level": 56,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 27
+      },
+      "intelligence": {
+        "flat": 18,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 13,
+      "Hellstone": 20
+    },
+    "id": 262
+  },
+  {
+    "name": "of the Unknown",
+    "level": 56,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": 5,
+        "percent": 0
+      },
+      "health": {
+        "flat": 349,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 31
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 16,
+      "Hellstone": 17
+    },
+    "id": 260
+  },
+  {
+    "name": "of Transition",
+    "level": 56,
+    "underworld": true,
+    "stats": {
+      "armour": {
+        "flat": 354,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 25,
+      "Cerberus' Pelt": 8
+    },
+    "id": 264
+  },
+  {
+    "name": "of Angst",
+    "level": 57,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 10,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": -13,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 32,
+      "Hellstone": 2
+    },
+    "id": 269
+  },
+  {
+    "name": "of Peril",
+    "level": 57,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 31,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 10
+      },
+      "charisma": {
+        "flat": -25,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 17,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hellstone": 5,
+      "Jasper": 4,
+      "Shadow Rune": 26
+    },
+    "id": 268
+  },
+  {
+    "name": "of Wings",
+    "level": 57,
+    "underworld": true,
+    "stats": {
+      "armour": {
+        "flat": 324,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 12
+      },
+      "critical_attack_value": {
+        "flat": 24,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Cerberus' Pelt": 6,
+      "Jasper": 1,
+      "Shadow Rune": 27
+    },
+    "id": 267
+  },
+  {
+    "name": "of Bondage",
+    "level": 58,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": -8,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 348,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 31,
+        "percent": -10
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 35
+      }
+    },
+    "materials": {
+      "Cerberus' Pelt": 9,
+      "Hellstone": 20,
+      "Jasper": 6
+    },
+    "id": 272
+  },
+  {
+    "name": "of Destruction",
+    "level": 58,
+    "underworld": true,
+    "stats": {
+      "health": {
+        "flat": 405,
+        "percent": 0
+      },
+      "strength": {
+        "flat": -23,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 30,
+      "Hellstone": 4
+    },
+    "id": 277
+  },
+  {
+    "name": "of Dread",
+    "level": 58,
+    "stats": {
+      "health": {
+        "flat": 351,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 18
+      },
+      "constitution": {
+        "flat": 5,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 140,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 31,
+      "Shadow Rune": 3
+    },
+    "id": 273
+  },
+  {
+    "name": "of Escape",
+    "level": 58,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 35
+      },
+      "agility": {
+        "flat": 23,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 9,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 4,
+      "Cuprit": 11,
+      "Hellstone": 19
+    },
+    "id": 270
+  },
+  {
+    "name": "of Languor",
+    "level": 58,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": 5,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 6,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 35
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 28
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 10,
+      "Hellstone": 14,
+      "Jasper": 10
+    },
+    "id": 274
+  },
+  {
+    "name": "of the Abyss",
+    "level": 58,
+    "underworld": true,
+    "stats": {
+      "block_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Cuprit": 34
+    },
+    "id": 275
+  },
+  {
+    "name": "of the Apparition",
+    "level": 58,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": -7,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 15,
+        "percent": 10
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -15
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 5,
+      "Hellstone": 29
+    },
+    "id": 282
+  },
+  {
+    "name": "of the Deep",
+    "level": 58,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": 6,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 33,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 11,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 18,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 34,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 20,
+      "Cuprit": 1,
+      "Hellstone": 11,
+      "Jasper": 2
+    },
+    "id": 278
+  },
+  {
+    "name": "of the Dream",
+    "level": 58,
+    "underworld": true,
+    "stats": {
+      "dexterity": {
+        "flat": 23,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 8,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 20,
+        "percent": 21
+      }
+    },
+    "materials": {
+      "Cuprit": 3,
+      "Jasper": 20,
+      "Shadow Rune": 11
+    },
+    "id": 276
+  },
+  {
+    "name": "of the Inferno",
+    "level": 58,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": 8,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 382,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 11,
+        "percent": 24
+      },
+      "intelligence": {
+        "flat": 22,
+        "percent": 20
+      },
+      "healing": {
+        "flat": 140,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 19,
+      "Cerberus' Pelt": 5,
+      "Hellstone": 10
+    },
+    "id": 279
+  },
+  {
+    "name": "of the Snake",
+    "level": 58,
+    "underworld": true,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 35
+      },
+      "constitution": {
+        "flat": -13,
+        "percent": 5
+      },
+      "charisma": {
+        "flat": 25,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -40
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 16,
+      "Hellstone": 10,
+      "Jasper": 7
+    },
+    "id": 271
+  },
+  {
+    "name": "of Torment",
+    "level": 58,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": 7,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 24
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 9,
+      "Hellstone": 25
+    },
+    "id": 281
+  },
+  {
+    "name": "of Torsion",
+    "level": 58,
+    "underworld": true,
+    "stats": {
+      "health": {
+        "flat": 460,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 29
+      },
+      "charisma": {
+        "flat": 17,
+        "percent": 15
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 8,
+      "Hellstone": 13,
+      "Jasper": 13
+    },
+    "id": 280
+  },
+  {
+    "name": "of Agony",
+    "level": 59,
+    "underworld": true,
+    "stats": {
+      "dexterity": {
+        "flat": 0,
+        "percent": 35
+      },
+      "healing": {
+        "flat": 112,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 17,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 15,
+      "Shadow Rune": 20
+    },
+    "id": 284
+  },
+  {
+    "name": "of Anguish",
+    "level": 59,
+    "underworld": true,
+    "stats": {
+      "armour": {
+        "flat": 392,
+        "percent": 0
+      },
+      "health": {
+        "flat": 422,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 29
+      },
+      "agility": {
+        "flat": 22,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 140,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 22,
+      "Cerberus' Pelt": 7,
+      "Cuprit": 2,
+      "Hellstone": 3
+    },
+    "id": 283
+  },
+  {
+    "name": "of Decay",
+    "level": 60,
+    "underworld": true,
+    "stats": {
+      "dexterity": {
+        "flat": 31,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 35
+      },
+      "critical_healing_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 26,
+      "Jasper": 5,
+      "Shadow Rune": 4
+    },
+    "id": 287
+  },
+  {
+    "name": "of the Gods",
+    "level": 60,
+    "underworld": true,
+    "stats": {
+      "agility": {
+        "flat": 0,
+        "percent": 30
+      },
+      "charisma": {
+        "flat": 10,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 29,
+      "Cuprit": 4,
+      "Jasper": 2
+    },
+    "id": 289
+  },
+  {
+    "name": "of the Plague",
+    "level": 60,
+    "stats": {
+      "health": {
+        "flat": 419,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 5
+      },
+      "charisma": {
+        "flat": 25,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 37,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Totem of Healing": 6,
+      "Essence of Reaction": 2,
+      "Phial of Charisma": 27
+    },
+    "id": 285
+  },
+  {
+    "name": "of the Sphinx",
+    "level": 60,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": 4,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 398,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 26,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 17
+      }
+    },
+    "materials": {
+      "Cerberus' Pelt": 15,
+      "Hellstone": 16,
+      "Shadow Rune": 4
+    },
+    "id": 288
+  },
+  {
+    "name": "of Torture",
+    "level": 59,
+    "underworld": true,
+    "stats": {
+      "dexterity": {
+        "flat": 0,
+        "percent": 35
+      },
+      "healing": {
+        "flat": 112,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 17,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Cerberus' Pelt": 13,
+      "Jasper": 22
+    },
+    "id": 286
+  },
+  {
+    "name": "of Hellfire",
+    "level": 65,
+    "stats": {
+      "constitution": {
+        "flat": -12,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 38
+    },
+    "id": 290
+  },
+  {
+    "name": "of Faith",
+    "level": 70,
+    "stats": {
+      "constitution": {
+        "flat": 0,
+        "percent": -18
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -5
+      },
+      "block_value": {
+        "flat": 38,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 27,
+      "Cuprit": 6,
+      "Jasper": 8
+    },
+    "id": 291
+  },
+  {
+    "name": "of the Druid",
+    "level": 75,
+    "stats": {
+      "armour": {
+        "flat": 398,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 24,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": -12,
+        "percent": -15
+      },
+      "critical_attack_value": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 38,
+      "Cerberus' Pelt": 2,
+      "Jasper": 1,
+      "Shadow Rune": 4
+    },
+    "id": 292
+  },
+  {
+    "name": "of the Chasm",
+    "level": 80,
+    "stats": {
+      "health": {
+        "flat": 406,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 20
+      },
+      "intelligence": {
+        "flat": -18,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 1,
+      "Jasper": 46
+    },
+    "id": 293
+  },
+  {
+    "name": "of Renown",
+    "level": 85,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 3,
+        "percent": 0
+      },
+      "health": {
+        "flat": 79,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -20
+      },
+      "constitution": {
+        "flat": 19,
+        "percent": 19
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 13
+      },
+      "block_value": {
+        "flat": 53,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 14,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Jasper": 2,
+      "Bark": 17,
+      "Raven Feather": 28,
+      "Moon Rune": 3
+    },
+    "id": 295
+  },
+  {
+    "name": "of Arbitration",
+    "level": 85,
+    "new": true,
+    "stats": {
+      "strength": {
+        "flat": -11,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 14,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 18
+      },
+      "intelligence": {
+        "flat": 29,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 295,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 39,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Cuprit": 2,
+      "Bark": 33,
+      "Raven Feather": 15
+    },
+    "id": 296
+  },
+  {
+    "name": "of the Elder",
+    "level": 85,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 235,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 19,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 24,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 9,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 195,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 67,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 79,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Cerberus' Pelt": 7,
+      "Bark": 7,
+      "Moon Rune": 36
+    },
+    "id": 297
+  },
+  {
+    "name": "of Impermanence",
+    "level": 85,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": -1,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 547,
+        "percent": 0
+      },
+      "health": {
+        "flat": 62,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 33,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 24
+      },
+      "block_value": {
+        "flat": 61,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Raven Feather": 9,
+      "Moon Rune": 41
+    },
+    "id": 298
+  },
+  {
+    "name": "of Challenge",
+    "level": 85,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 283,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 17
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 14
+      },
+      "healing": {
+        "flat": 215,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 63,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Waters of Oblivion": 5,
+      "Bark": 31,
+      "Raven Feather": 7,
+      "Moon Rune": 8
+    },
+    "id": 294
+  },
+  {
+    "name": "of Legend",
+    "level": 87,
+    "new": true,
+    "stats": {
+      "health": {
+        "flat": 38,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 24,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 210,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 69,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 82,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 35,
+      "Moon Rune": 16
+    },
+    "id": 300
+  },
+  {
+    "name": "of Bloodletting",
+    "level": 87,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 5,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 259,
+        "percent": 0
+      },
+      "health": {
+        "flat": 599,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 11,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 21,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 14
+      },
+      "threat": {
+        "flat": 76,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 22,
+      "Raven Feather": 29
+    },
+    "id": 299
+  },
+  {
+    "name": "of the Fallen",
+    "level": 88,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 7,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 558,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 11
+      },
+      "charisma": {
+        "flat": 25,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 18,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 16,
+      "Raven Feather": 16,
+      "Moon Rune": 20
+    },
+    "id": 301
+  },
+  {
+    "name": "of Bravery",
+    "level": 90,
+    "new": true,
+    "stats": {
+      "health": {
+        "flat": 37,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 25,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 59,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 67,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hellstone": 2,
+      "Raven Feather": 5,
+      "Jet": 45
+    },
+    "id": 304
+  },
+  {
+    "name": "of the Saviour",
+    "level": 90,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": -4,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 640,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 17,
+        "percent": 34
+      },
+      "block_value": {
+        "flat": 83,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 135,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 7,
+      "Raven Feather": 5,
+      "Jet": 35,
+      "Moon Rune": 6
+    },
+    "id": 303
+  },
+  {
+    "name": "of Ruthlessness",
+    "level": 90,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": -2,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 575,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 33,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 25
+      },
+      "critical_healing_value": {
+        "flat": 38,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 16,
+      "Jet": 10,
+      "Glyph of the Grove": 27
+    },
+    "id": 305
+  },
+  {
+    "name": "of Corruption",
+    "level": 90,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 80,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 28,
+        "percent": 18
+      },
+      "constitution": {
+        "flat": 11,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 95,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 72,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 59,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Raven Feather": 8,
+      "Jet": 45
+    },
+    "id": 302
+  },
+  {
+    "name": "of Deference",
+    "level": 92,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 600,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 27,
+        "percent": 0
+      },
+      "health": {
+        "flat": 79,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 18,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 41,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Raven Feather": 17,
+      "Moon Rune": 37
+    },
+    "id": 306
+  },
+  {
+    "name": "of Distance",
+    "level": 93,
+    "new": true,
+    "stats": {
+      "health": {
+        "flat": 75,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 23
+      },
+      "healing": {
+        "flat": 85,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 52,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 28,
+      "Jet": 27
+
+    },
+    "id": 307
+  },
+  {
+    "name": "of the Eclipse",
+    "level": 94,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 8,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 180,
+        "percent": 0
+      },
+      "health": {
+        "flat": 38,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 8
+      },
+      "agility": {
+        "flat": 25,
+        "percent": 19
+      },
+      "block_value": {
+        "flat": 59,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 13,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Raven Feather": 23,
+      "Jet": 20,
+      "Moon Rune": 11
+    },
+    "id": 308
+  },
+  {
+    "name": "of Myth",
+    "level": 95,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 7,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 219,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 19,
+        "percent": 12
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": -25
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 12
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 12
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 12
+      },
+      "intelligence": {
+        "flat": 14,
+        "percent": 12
+      },
+      "critical_attack_value": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Jet": 39,
+      "Moon Rune": 7
+    },
+    "id": 310
+  },
+  {
+    "name": "of Reason",
+    "level": 95,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 4,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 640,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 18
+      },
+      "dexterity": {
+        "flat": 24,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": -12,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 75,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 19,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 3,
+      "Moon Rune": 53
+    },
+    "id": 311
+  },
+  {
+    "name": "of Shade",
+    "level": 95,
+    "new": true,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 20
+      },
+      "dexterity": {
+        "flat": 32,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 28,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 73,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 38,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 130,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Jet": 39,
+      "Moon Rune": 7
+    },
+    "id": 312
+  },
+  {
+    "name": "of Vengeance",
+    "level": 95,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": -2,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 564,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 34,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 26
+      },
+      "healing": {
+        "flat": 58,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 82,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 48,
+      "Raven Feather": 8
+    },
+    "id": 313
+  },
+  {
+    "name": "of Purification",
+    "level": 95,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 80,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 160,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 48,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 2,
+      "Jet": 49,
+      "Glyph of the Grove": 5
+    },
+    "id": 309
+  },
+  {
+    "name": "of Unyielding",
+    "level": 97,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 140,
+        "percent": 0
+      },
+      "health": {
+        "flat": 723,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 23
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 19
+      },
+      "healing": {
+        "flat": 58,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 5,
+      "Jet": 36,
+      "Moon Rune": 12,
+      "Glyph of the Grove": 4
+    },
+    "id": 314
+  },
+  {
+    "name": "of Fortune",
+    "level": 98,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 10,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 615,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 12,
+        "percent": 14
+      },
+      "charisma": {
+        "flat": 28,
+        "percent": 16
+      },
+      "critical_attack_value": {
+        "flat": 18,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 39,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 41,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 22,
+      "Jet": 19,
+      "Moon Rune": 15
+    },
+    "id": 315
+  },
+  {
+    "name": "of the Arena",
+    "level": 100,
+    "new": true,
+    "stats": {
+      "healing": {
+        "flat": 349,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 58,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Jet": 23,
+      "Moon Rune": 36
+    },
+    "id": 316
+  },
+  {
+    "name": "of Awe",
+    "level": 101,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 79,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 30,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 268,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 55,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 75,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 16,
+      "Raven Feather": 19,
+      "Glyph of the Grove": 24
+    },
+    "id": 317
+  },
+  {
+    "name": "of Destiny",
+    "level": 102,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 90,
+        "percent": 0
+      },
+      "health": {
+        "flat": 84,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": -4,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 39,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hellstone": 4,
+      "Bark": 54,
+      "Glyph of the Grove": 3
+    },
+    "id": 318
+  },
+  {
+    "name": "of Prudence",
+    "level": 103,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": -5,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 683,
+        "percent": 0
+      },
+      "health": {
+        "flat": 80,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 37,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 26
+      },
+      "block_value": {
+        "flat": 59,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Moon Rune": 7,
+      "Glyph of the Grove": 54
+    },
+    "id": 319
+  },
+  {
+    "name": "of Threat",
+    "level": 105,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 13,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 708,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 29
+      },
+      "charisma": {
+        "flat": 30,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 39,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 17,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 10,
+      "Raven Feather": 10,
+      "Moon Rune": 37,
+      "Glyph of the Grove": 5
+    },
+    "id": 320
+  },
+  {
+    "name": "of Daredevilry",
+    "level": 107,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 580,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 21,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 13
+      },
+      "agility": {
+        "flat": 16,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 19,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 13
+      },
+      "block_value": {
+        "flat": 62,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 64,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 22,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Druid's Potion": 57,
+      "Glyph of the Grove": 6
+    },
+    "id": 321
+  },
+  {
+    "name": "of Broken Oaths",
+    "level": 108,
+    "new": true,
+    "stats": {
+      "health": {
+        "flat": 41,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 31,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 300,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 62,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 10,
+      "Raven Feather": 18,
+      "Glyph of the Grove": 35
+    },
+    "id": 322
+  },
+  {
+    "name": "of Swordplay",
+    "level": 110,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 210,
+        "percent": 0
+      },
+      "health": {
+        "flat": 77,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": -10
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -12
+      },
+      "charisma": {
+        "flat": 12,
+        "percent": 11
+      },
+      "intelligence": {
+        "flat": 49,
+        "percent": 29
+      },
+      "healing": {
+        "flat": 485,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 89,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Druid's Potion": 62,
+      "Glyph of the Grove": 3
+    },
+    "id": 323
+  },
+  {
+    "name": "of Ramparts",
+    "level": 112,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 14,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 695,
+        "percent": 0
+      },
+      "health": {
+        "flat": 82,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 35,
+        "percent": 21
+      },
+      "constitution": {
+        "flat": 18,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -18
+      },
+      "intelligence": {
+        "flat": -8,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 19,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 110,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 18,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 8,
+      "Druid's Potion": 44,
+      "Glyph of the Grove": 14
+    },
+    "id": 324
+  },
+  {
+    "name": "of Absolution",
+    "level": 115,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 756,
+        "percent": 0
+      },
+      "health": {
+        "flat": 85,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 12,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 24,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": -19,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 33,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 16,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 39,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 19,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Raven Feather": 2,
+      "Druid's Potion": 44,
+      "Moon Rune": 2,
+      "Glyph of the Grove": 21
+    },
+    "id": 325
+  },
+  {
+    "name": "of Exultation",
+    "level": 117,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 7,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 480,
+        "percent": 0
+      },
+      "health": {
+        "flat": 75,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 43,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 22
+      }
+    },
+    "materials": {
+      "Bark": 22,
+      "Raven Feather": 11,
+      "Druid's Potion": 12,
+      "Moon Rune": 12,
+      "Glyph of the Grove": 12
+    },
+    "id": 326
+  },
+  {
+    "name": "of Justice",
+    "level": 120,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 18,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 61,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 38,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -20
+      },
+      "critical_attack_value": {
+        "flat": -9,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 40,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Raven Feather": 16,
+      "Druid's Potion": 49,
+      "Glyph of the Grove": 5
+    },
+    "id": 327
+  },
+  {
+    "name": "of Hazard",
+    "level": 132,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 56,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 37,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 312,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 65,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 80,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Jet": 23,
+      "Druid's Potion": 24,
+      "Glyph of the Grove": 25
+    },
+    "id": 329
+  },
+  {
+    "name": "of Menace",
+    "level": 122,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 9,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 745,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 21,
+        "percent": -6
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 22
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 20
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -10
+      },
+      "critical_attack_value": {
+        "flat": 20,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 38,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Druid's Potion": 62,
+      "Moon Rune": 7,
+      "Glyph of the Grove": 3
+    },
+    "id": 328
+  },
+  {
+    "name": "of Heroism",
+    "level": 125,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 90,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": -7
+      },
+      "agility": {
+        "flat": 33,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 21
+      },
+      "intelligence": {
+        "flat": 47,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 554,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 70,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 81,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bark": 11,
+      "Raven Feather": 39,
+      "Moon Rune": 23
+    },
+    "id": 330
+  },
+  {
+    "name": "of Resolve",
+    "level": 127,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 8,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 828,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 51,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 29
+      },
+      "constitution": {
+        "flat": 39,
+        "percent": 9
+      },
+      "block_value": {
+        "flat": 61,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 25,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Druid's Potion": 57,
+      "Glyph of the Grove": 18
+    },
+    "id": 331
+  },
+  {
+    "name": "of Ascendency",
+    "level": 130,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 375,
+        "percent": 0
+      },
+      "health": {
+        "flat": 1025,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": -8
+      },
+      "dexterity": {
+        "flat": 23,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 38,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 19,
+        "percent": 39
+      }
+    },
+    "materials": {
+      "Druid's Potion": 37,
+      "Moon Rune": 17,
+      "Glyph of the Grove": 22
+    },
+    "id": 332
+  },
+  {
+    "name": "of Force",
+    "level": 132,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 12,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 812,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 19
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 19
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 19
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -18
+      },
+      "charisma": {
+        "flat": 39,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 21,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 59,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Raven Feather": 3,
+      "Druid's Potion": 71,
+      "Glyph of the Grove": 3
+    },
+    "id": 333
+  }
+]

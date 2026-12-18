@@ -1,0 +1,7452 @@
+[
+  {
+    "name": "Amoviels",
+    "level": 16,
+    "stats": {
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 10
+    },
+    "id": 35
+  },
+  {
+    "id": 36,
+    "name": "Calódiens",
+    "level": 16,
+    "stats": {
+      "armour": {
+        "flat": 100,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 3,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Linen Strip": 8,
+      "Wool": 1,
+      "Jute Patch": 1
+    }
+  },
+  {
+    "name": "Tinothiels",
+    "level": 16,
+    "stats": {
+      "armour": {
+        "flat": 60,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hemp": 3,
+      "Linen Strip": 7
+    },
+    "id": 32
+  },
+  {
+    "name": "Kosmonas",
+    "level": 17,
+    "stats": {
+      "health": {
+        "flat": 26,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -6
+      }
+    },
+    "materials": {
+      "Hemp": 3,
+      "Silk Thread": 7
+    },
+    "id": 60
+  },
+  {
+    "name": "Reinkes",
+    "level": 18,
+    "stats": {
+      "agility": {
+        "flat": 0,
+        "percent": -8
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -6
+      },
+      "intelligence": {
+        "flat": 1,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 20,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 3,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 1,
+      "Hemp": 9,
+      "Jute Patch": 2
+    },
+    "id": 61
+  },
+  {
+    "name": "Mimas",
+    "level": 19,
+    "stats": {
+      "strength": {
+        "flat": 1,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 1,
+        "percent": 7
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -7
+      },
+      "charisma": {
+        "flat": 1,
+        "percent": 8
+      }
+    },
+    "materials": {
+      "Fang": 1,
+      "Hemp": 2,
+      "Jute Patch": 4,
+      "Silk Thread": 5
+    },
+    "id": 62
+  },
+  {
+    "name": "Elvilmandels",
+    "level": 20,
+    "stats": {
+      "damage": {
+        "flat": 1,
+        "percent": 0
+      },
+      "health": {
+        "flat": 100,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 8,
+      "Hemp": 4
+    },
+    "id": 5
+  },
+  {
+    "name": "Denovs",
+    "level": 21,
+    "stats": {
+      "dexterity": {
+        "flat": 2,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 6
+      }
+    },
+    "materials": {},
+    "id": 12
+  },
+  {
+    "name": "Nariths",
+    "level": 21,
+    "stats": {
+      "damage": {
+        "flat": 1,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 9,
+      "Wool": 2,
+      "Hemp": 2
+    },
+    "id": 31
+  },
+  {
+    "name": "Zickezackes",
+    "level": 21,
+    "stats": {
+      "health": {
+        "flat": 21,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -10
+      },
+      "block_value": {
+        "flat": 3,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 8,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hemp": 1,
+      "Jute Patch": 10,
+      "Silk Thread": 3
+    },
+    "id": 63
+  },
+  {
+    "name": "Solitanis",
+    "level": 22,
+    "stats": {
+      "constitution": {
+        "flat": -1,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": -1,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 1,
+        "percent": 8
+      },
+      "healing": {
+        "flat": 20,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 3,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hemp": 13,
+      "Silk Thread": 1
+    },
+    "id": 64
+  },
+  {
+    "name": "Sugos",
+    "level": 22,
+    "stats": {
+      "damage": {
+        "flat": 3,
+        "percent": 0
+      },
+      "health": {
+        "flat": 120,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 6,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 4
+      }
+    },
+    "materials": {
+      "Fang": 9,
+      "Wool": 2,
+      "Hemp": 2
+    },
+    "id": 22
+  },
+  {
+    "name": "Vuthiels",
+    "level": 22,
+    "stats": {
+      "damage": {
+        "flat": 2,
+        "percent": 0
+      },
+      "health": {
+        "flat": 30,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 3,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 10,
+      "Hemp": 1,
+      "Silk Thread": 2
+    },
+    "id": 33
+  },
+  {
+    "name": "Frabos",
+    "level": 23,
+    "stats": {
+      "damage": {
+        "flat": 2,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 6,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 12
+      }
+    },
+    "materials": {
+      "Fang": 7,
+      "Jute Patch": 2,
+      "Silk Thread": 5
+    },
+    "id": 23
+  },
+  {
+    "name": "Mermereus",
+    "level": 23,
+    "stats": {
+      "strength": {
+        "flat": 1,
+        "percent": 11
+      },
+      "dexterity": {
+        "flat": 1,
+        "percent": 7
+      },
+      "charisma": {
+        "flat": 1,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": -1,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 3,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 2,
+      "Wool": 11,
+      "Hemp": 1,
+      "Silk Thread": 1
+    },
+    "id": 65
+  },
+  {
+    "name": "Poirins",
+    "level": 23,
+    "stats": {
+      "armour": {
+        "flat": 280,
+        "percent": 0
+      },
+      "health": {
+        "flat": 60,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 4
+      },
+      "agility": {
+        "flat": 5,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Linen Strip": 11,
+      "Jute Patch": 1,
+      "Hemp": 1,
+      "Fang": 1
+    },
+    "id": 39
+  },
+  {
+    "name": "Chealoths",
+    "level": 24,
+    "stats": {
+      "health": {
+        "flat": 300,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 8,
+        "percent": 14
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 6
+      }
+    },
+    "materials": {
+      "Hemp": 11,
+      "Silk Thread": 3
+    },
+    "id": 18
+  },
+  {
+    "name": "Watzmanns",
+    "level": 24,
+    "stats": {
+      "health": {
+        "flat": 30,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 1,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -9
+      },
+      "block_value": {
+        "flat": 5,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 12,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Jute Patch": 10,
+      "Silk Thread": 3,
+      "Hemp": 1,
+      "Fang": 1
+    },
+    "id": 66
+  },
+  {
+    "name": "Doitrems",
+    "level": 25,
+    "stats": {
+      "armour": {
+        "flat": 50,
+        "percent": 0
+      },
+      "health": {
+        "flat": 25,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 8,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 6
+      }
+    },
+    "materials": {
+      "Wool": 5,
+      "Hemp": 2,
+      "Linen Strip": 5,
+      "Jute Patch": 4
+    },
+    "id": 4
+  },
+  {
+    "name": "Tanias",
+    "level": 25,
+    "stats": {
+      "armour": {
+        "flat": 250,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 1
+      },
+      "agility": {
+        "flat": -2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Wool": 1,
+      "Linen Strip": 14,
+      "Jute Patch": 1
+    },
+    "id": 34
+  },
+  {
+    "name": "Uróthiens",
+    "level": 25,
+    "stats": {
+      "damage": {
+        "flat": 6,
+        "percent": 0
+      },
+      "health": {
+        "flat": 24,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 6,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 4
+      }
+    },
+    "materials": {
+      "Fang": 13,
+      "Wool": 1,
+      "Hemp": 1
+    },
+    "id": 38
+  },
+  {
+    "name": "Elywens",
+    "level": 26,
+    "stats": {
+      "health": {
+        "flat": 180,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 5
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 5
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 5
+      }
+    },
+    "materials": {
+      "Wool": 4,
+      "Hemp": 8,
+      "Jute Patch": 4
+    },
+    "id": 37
+  },
+  {
+    "name": "Frickoys",
+    "level": 26,
+    "stats": {
+      "charisma": {
+        "flat": 0,
+        "percent": -9
+      },
+      "intelligence": {
+        "flat": 1,
+        "percent": 10
+      },
+      "critical_healing_value": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hemp": 11,
+      "Silk Thread": 5
+    },
+    "id": 67
+  },
+  {
+    "name": "Lothays",
+    "level": 26,
+    "stats": {
+      "damage": {
+        "flat": 4,
+        "percent": 0
+      },
+      "health": {
+        "flat": 120,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 14,
+      "Hemp": 2
+    },
+    "id": 16
+  },
+  {
+    "name": "Rayols",
+    "level": 27,
+    "stats": {
+      "damage": {
+        "flat": 7,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 120,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 6,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 5
+      }
+    },
+    "materials": {
+      "Fang": 12,
+      "Wool": 1,
+      "Linen Strip": 3
+    },
+    "id": 10
+  },
+  {
+    "name": "Redos",
+    "level": 27,
+    "stats": {
+      "armour": {
+        "flat": 100,
+        "percent": 0
+      },
+      "health": {
+        "flat": 200,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 4,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Wool": 2,
+      "Hemp": 5,
+      "Linen Strip": 8,
+      "Jute Patch": 2
+    },
+    "id": 24
+  },
+  {
+    "name": "Skiterus",
+    "level": 27,
+    "stats": {
+      "strength": {
+        "flat": 1,
+        "percent": 11
+      },
+      "dexterity": {
+        "flat": -1,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 11
+      },
+      "charisma": {
+        "flat": 1,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": -1,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 5,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 2,
+      "Wool": 11,
+      "Hemp": 1,
+      "Jute Patch": 3,
+      "Silk Thread": 1
+    },
+    "id": 68
+  },
+  {
+    "name": "Umilawens",
+    "level": 27,
+    "stats": {
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 5,
+      "Wool": 5,
+      "Silk Thread": 5
+    },
+    "id": 48
+  },
+  {
+    "name": "Bilgs",
+    "level": 28,
+    "stats": {
+      "armour": {
+        "flat": 240,
+        "percent": 0
+      },
+      "health": {
+        "flat": 90,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 6,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 2,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Wool": 2,
+      "Hemp": 2,
+      "Linen Strip": 12,
+      "Jute Patch": 1
+    },
+    "id": 27
+  },
+  {
+    "name": "Chalinis",
+    "level": 28,
+    "stats": {
+      "armour": {
+        "flat": 100,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 12,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 1,
+      "Linen Strip": 9,
+      "Silk Thread": 7
+    },
+    "id": 41
+  },
+  {
+    "name": "Gadriewens",
+    "level": 28,
+    "stats": {
+      "armour": {
+        "flat": 140,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 25
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 10
+      }
+    },
+    "materials": {
+      "Linen Strip": 6,
+      "Jute Patch": 8,
+      "Silk Thread": 3
+    },
+    "id": 20
+  },
+  {
+    "name": "Granks",
+    "level": 28,
+    "stats": {
+      "armour": {
+        "flat": 100,
+        "percent": 0
+      },
+      "health": {
+        "flat": 100,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 4
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 2
+      }
+    },
+    "materials": {
+      "Linen Strip": 10,
+      "Hemp": 4,
+      "Silk Thread": 2,
+      "Fang": 2
+    },
+    "id": 26
+  },
+  {
+    "name": "Rynightes",
+    "level": 28,
+    "stats": {
+      "armour": {
+        "flat": 60,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 12,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 8,
+        "percent": 4
+      }
+    },
+    "materials": {
+      "Hemp": 6,
+      "Linen Strip": 5,
+      "Silk Thread": 7
+    },
+    "id": 11
+  },
+  {
+    "name": "Xus",
+    "level": 28,
+    "stats": {
+      "health": {
+        "flat": 32,
+        "percent": 0
+      },
+      "agility": {
+        "flat": -1,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 5,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 14,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hemp": 1,
+      "Jute Patch": 12,
+      "Silk Thread": 4
+    },
+    "id": 69
+  },
+  {
+    "name": "Asendacs",
+    "level": 29,
+    "stats": {
+      "armour": {
+        "flat": 220,
+        "percent": 0
+      },
+      "health": {
+        "flat": 90,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Wool": 1,
+      "Hemp": 2,
+      "Linen Strip": 14
+    },
+    "id": 17
+  },
+  {
+    "name": "Ibiwans",
+    "level": 29,
+    "stats": {
+      "damage": {
+        "flat": 6,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 75,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 10,
+        "percent": 4
+      }
+    },
+    "materials": {
+      "Fang": 12,
+      "Linen Strip": 2,
+      "Hemp": 2
+    },
+    "id": 15
+  },
+  {
+    "name": "Amelias",
+    "level": 30,
+    "stats": {
+      "damage": {
+        "flat": 2,
+        "percent": 0
+      },
+      "health": {
+        "flat": 100,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 16,
+      "Hemp": 2
+    },
+    "id": 2
+  },
+  {
+    "name": "Bacias",
+    "level": 30,
+    "stats": {
+      "damage": {
+        "flat": 7,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 175,
+        "percent": 0
+      },
+      "health": {
+        "flat": 60,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 6,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 12,
+      "Hemp": 2,
+      "Linen Strip": 4,
+      "Silk Thread": 1
+    },
+    "id": 45
+  },
+  {
+    "name": "Grasscrawlers",
+    "level": 30,
+    "stats": {
+      "armour": {
+        "flat": 100,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 8,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Wool": 5,
+      "Linen Strip": 10,
+      "Jute Patch": 2
+    },
+    "id": 3
+  },
+  {
+    "name": "Ismaels",
+    "level": 30,
+    "stats": {
+      "damage": {
+        "flat": -1,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": -1,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -11
+      },
+      "intelligence": {
+        "flat": 1,
+        "percent": 13
+      },
+      "healing": {
+        "flat": 28,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 6,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 2,
+      "Wool": 1,
+      "Hemp": 13,
+      "Silk Thread": 2
+    },
+    "id": 70
+  },
+  {
+    "name": "Isundels",
+    "level": 30,
+    "stats": {
+      "armour": {
+        "flat": 140,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 12
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 12
+      }
+    },
+    "materials": {
+      "Fang": 4,
+      "Hemp": 4,
+      "Linen Strip": 10
+    },
+    "id": 6
+  },
+  {
+    "name": "Kedyssis",
+    "level": 30,
+    "stats": {
+      "health": {
+        "flat": 60,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 8,
+        "percent": 14
+      }
+    },
+    "materials": {
+      "Fang": 15,
+      "Hemp": 3
+    },
+    "id": 43
+  },
+  {
+    "name": "Mooncruchers",
+    "level": 30,
+    "stats": {
+      "armour": {
+        "flat": 220,
+        "percent": 0
+      },
+      "health": {
+        "flat": 60,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 4,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Wool": 2,
+      "Hemp": 2,
+      "Linen Strip": 14,
+      "Jute Patch": 1
+    },
+    "id": 29
+  },
+  {
+    "name": "Berrys",
+    "level": 31,
+    "stats": {
+      "armour": {
+        "flat": 200,
+        "percent": 0
+      },
+      "health": {
+        "flat": 375,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 14,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Linen Strip": 10,
+      "Hemp": 5,
+      "Jute Patch": 4
+    },
+    "id": 9
+  },
+  {
+    "name": "Ciallans",
+    "level": 31,
+    "stats": {
+      "damage": {
+        "flat": 4,
+        "percent": 0
+      },
+      "health": {
+        "flat": 75,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 4,
+        "percent": 24
+      }
+    },
+    "materials": {
+      "Fang": 18,
+      "Hemp": 1
+    },
+    "id": 42
+  },
+  {
+    "name": "Cisiens",
+    "level": 31,
+    "stats": {
+      "armour": {
+        "flat": 300,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 8,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 8,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 8,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Wool": 2,
+      "Hemp": 2,
+      "Linen Strip": 13,
+      "Jute Patch": 2
+    },
+    "id": 44
+  },
+  {
+    "name": "Elrarangs",
+    "level": 31,
+    "stats": {
+      "dexterity": {
+        "flat": 0,
+        "percent": 24
+      }
+    },
+    "materials": {
+      "Wool": 19
+    },
+    "id": 19
+  },
+  {
+    "name": "Gonaks",
+    "level": 31,
+    "stats": {
+      "damage": {
+        "flat": 6,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 160,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 6
+      }
+    },
+    "materials": {
+      "Fang": 13,
+      "Hemp": 1,
+      "Linen Strip": 5
+    },
+    "id": 25
+  },
+  {
+    "name": "Lurtscharas",
+    "level": 31,
+    "stats": {
+      "strength": {
+        "flat": 1,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 1,
+        "percent": 14
+      },
+      "constitution": {
+        "flat": -2,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 11
+      },
+      "critical_attack_value": {
+        "flat": 5,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 1,
+      "Wool": 15,
+      "Hemp": 1,
+      "Silk Thread": 4
+    },
+    "id": 71
+  },
+  {
+    "name": "Asayseths",
+    "level": 32,
+    "stats": {
+      "damage": {
+        "flat": 3,
+        "percent": 0
+      },
+      "health": {
+        "flat": 140,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 6
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 12
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 6
+      }
+    },
+    "materials": {
+      "Fang": 9,
+      "Wool": 2,
+      "Hemp": 2,
+      "Jute Patch": 4,
+      "Silk Thread": 2
+    },
+    "id": 40
+  },
+  {
+    "name": "Beasthammers",
+    "level": 32,
+    "stats": {
+      "damage": {
+        "flat": 6,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 6,
+        "percent": 13
+      }
+    },
+    "materials": {
+      "Fang": 19
+    },
+    "id": 28
+  },
+  {
+    "name": "Chabdyns",
+    "level": 32,
+    "stats": {
+      "damage": {
+        "flat": 3,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 16
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -2
+      }
+    },
+    "materials": {
+      "Fang": 18,
+      "Silk Thread": 1
+    },
+    "id": 13
+  },
+  {
+    "name": "Demonkillers",
+    "level": 32,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 15
+      },
+      "constitution": {
+        "flat": 16,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 8,
+      "Hemp": 11
+    },
+    "id": 30
+  },
+  {
+    "name": "Frientas",
+    "level": 32,
+    "stats": {
+      "armour": {
+        "flat": 99,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 15
+      },
+      "block_value": {
+        "flat": 5,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 7,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 18,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Fang": 2,
+      "Linen Strip": 3,
+      "Jute Patch": 9,
+      "Silk Thread": 5
+    },
+    "id": 72
+  },
+  {
+    "name": "Peragos",
+    "level": 32,
+    "stats": {
+      "armour": {
+        "flat": 350,
+        "percent": 0
+      },
+      "health": {
+        "flat": 180,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 8,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Linen Strip": 14,
+      "Hemp": 4,
+      "Silk Thread": 1
+    },
+    "id": 21
+  },
+  {
+    "name": "Zeindras",
+    "level": 32,
+    "stats": {
+      "damage": {
+        "flat": 3,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 160,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 6
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 8
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 24
+      }
+    },
+    "materials": {
+      "Fang": 6,
+      "Wool": 2,
+      "Linen Strip": 5,
+      "Jute Patch": 2,
+      "Silk Thread": 6
+    },
+    "id": 47
+  },
+  {
+    "name": "Galarands",
+    "level": 33,
+    "stats": {
+      "armour": {
+        "flat": 200,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 10,
+        "percent": 15
+      }
+    },
+    "materials": {
+      "Hemp": 7,
+      "Linen Strip": 13
+    },
+    "id": 8
+  },
+  {
+    "name": "Kerrannas",
+    "level": 33,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 22
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 22
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 22
+      }
+    },
+    "materials": {
+      "Fang": 5,
+      "Wool": 7,
+      "Jute Patch": 8
+    },
+    "id": 49
+  },
+  {
+    "name": "Rakrests",
+    "level": 33,
+    "stats": {
+      "armour": {
+        "flat": 190,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 10,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 5
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 5
+      }
+    },
+    "materials": {
+      "Fang": 4,
+      "Wool": 2,
+      "Linen Strip": 12,
+      "Jute Patch": 2
+    },
+    "id": 14
+  },
+  {
+    "id": 73,
+    "name": "Tûnêsés",
+    "level": 33,
+    "stats": {
+      "charisma": {
+        "flat": 0,
+        "percent": -14
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 12
+      },
+      "healing": {
+        "flat": 40,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hemp": 16,
+      "Silk Thread": 4
+    }
+  },
+  {
+    "name": "Heudois",
+    "level": 35,
+    "stats": {
+      "dexterity": {
+        "flat": 0,
+        "percent": 15
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 13
+      },
+      "intelligence": {
+        "flat": -1,
+        "percent": -1
+      },
+      "critical_attack_value": {
+        "flat": 7,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Scale": 16,
+      "Water Seal": 3,
+      "Adrenaline": 2
+    },
+    "id": 74
+  },
+  {
+    "name": "Orlelds",
+    "level": 35,
+    "stats": {
+      "damage": {
+        "flat": 3,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 5
+      }
+    },
+    "materials": {
+      "Flintstone": 21
+    },
+    "id": 1
+  },
+  {
+    "name": "Adendathiels",
+    "level": 36,
+    "stats": {
+      "damage": {
+        "flat": 6,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 8,
+        "percent": 22
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -5
+      }
+    },
+    "materials": {
+      "Water Seal": 1,
+      "Flintstone": 20
+    },
+    "id": 46
+  },
+  {
+    "name": "Melanchaetas",
+    "level": 36,
+    "stats": {
+      "armour": {
+        "flat": 76,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 8,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 26,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Scale": 2,
+      "Lapis Lazuli": 13,
+      "Water Seal": 6,
+      "Flintstone": 1
+    },
+    "id": 75
+  },
+  {
+    "name": "Bereccas",
+    "level": 37,
+    "stats": {
+      "strength": {
+        "flat": -1,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 2,
+        "percent": 16
+      },
+      "healing": {
+        "flat": 18,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 7,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Flintstone": 1,
+      "Adrenaline": 22
+    },
+    "id": 76
+  },
+  {
+    "name": "Lulus",
+    "level": 39,
+    "stats": {
+      "strength": {
+        "flat": 2,
+        "percent": 13
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 15
+      },
+      "constitution": {
+        "flat": -2,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 14
+      }
+    },
+    "materials": {
+      "Water Seal": 9,
+      "Lapis Lazuli": 8,
+      "Flintstone": 5,
+      "Scale": 1,
+      "Adrenaline": 1
+    },
+    "id": 77
+  },
+  {
+    "name": "Ashitills",
+    "level": 40,
+    "stats": {
+      "damage": {
+        "flat": 6,
+        "percent": 0
+      },
+      "health": {
+        "flat": 400,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 10,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 25
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -13
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 12
+      }
+    },
+    "materials": {
+      "Scale": 4,
+      "Lapis Lazuli": 3,
+      "Flintstone": 13,
+      "Adrenaline": 4
+    },
+    "id": 50
+  },
+  {
+    "name": "Phalangens",
+    "level": 40,
+    "stats": {
+      "armour": {
+        "flat": 108,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Scale": 24
+    },
+    "id": 78
+  },
+  {
+    "name": "Fitschis",
+    "level": 41,
+    "stats": {
+      "strength": {
+        "flat": -3,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -13
+      },
+      "intelligence": {
+        "flat": 2,
+        "percent": 19
+      },
+      "healing": {
+        "flat": 40,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 8,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Lapis Lazuli": 3,
+      "Flintstone": 1,
+      "Adrenaline": 20
+    },
+    "id": 79
+  },
+  {
+    "name": "Umfetas",
+    "level": 42,
+    "stats": {
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": -2,
+        "percent": 14
+      },
+      "constitution": {
+        "flat": -2,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 3,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": -2,
+        "percent": -2
+      }
+    },
+    "materials": {
+      "Scale": 12,
+      "Water Seal": 2,
+      "Flintstone": 1,
+      "Adrenaline": 9
+    },
+    "id": 80
+  },
+  {
+    "name": "Uridos",
+    "level": 42,
+    "stats": {
+      "damage": {
+        "flat": 7,
+        "percent": 0
+      },
+      "health": {
+        "flat": 300,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 15,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": -13
+      },
+      "agility": {
+        "flat": 18,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 28
+      }
+    },
+    "materials": {
+      "Flintstone": 15,
+      "Adrenaline": 5,
+      "Lapis Lazuli": 3,
+      "Scale": 2
+    },
+    "id": 51
+  },
+  {
+    "name": "Ronaldas",
+    "level": 44,
+    "stats": {
+      "health": {
+        "flat": 49,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -16
+      },
+      "block_value": {
+        "flat": 9,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 7,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 30,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Scale": 1,
+      "Lapis Lazuli": 18,
+      "Water Seal": 7,
+      "Flintstone": 1,
+      "Adrenaline": 1
+    },
+    "id": 81
+  },
+  {
+    "name": "Medonis",
+    "level": 45,
+    "stats": {
+      "agility": {
+        "flat": 0,
+        "percent": -20
+      },
+      "intelligence": {
+        "flat": 2,
+        "percent": 16
+      },
+      "healing": {
+        "flat": 56,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 7,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Lapis Lazuli": 5,
+      "Adrenaline": 22
+    },
+    "id": 82
+  },
+  {
+    "id": 7,
+    "name": "Táliths",
+    "level": 45,
+    "stats": {
+      "damage": {
+        "flat": 7,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 400,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 20
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 20
+      }
+    },
+    "materials": {
+      "Flintstone": 22,
+      "Scale": 5
+    }
+  },
+  {
+    "name": "Gidras",
+    "level": 46,
+    "stats": {
+      "strength": {
+        "flat": 2,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 3,
+        "percent": 21
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 20
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -2
+      },
+      "critical_attack_value": {
+        "flat": 9,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Scale": 20,
+      "Water Seal": 5,
+      "Flintstone": 1,
+      "Adrenaline": 2
+    },
+    "id": 83
+  },
+  {
+    "name": "Fustriels",
+    "level": 48,
+    "stats": {
+      "armour": {
+        "flat": 147,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 3,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 11,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 9,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 36,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Scale": 3,
+      "Lapis Lazuli": 17,
+      "Water Seal": 7,
+      "Flintstone": 1
+    },
+    "id": 84
+  },
+  {
+    "name": "Heuhois",
+    "level": 49,
+    "stats": {
+      "damage": {
+        "flat": -2,
+        "percent": 0
+      },
+      "strength": {
+        "flat": -3,
+        "percent": -17
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -14
+      },
+      "intelligence": {
+        "flat": 3,
+        "percent": 21
+      },
+      "critical_healing_value": {
+        "flat": 8,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Flintstone": 10,
+      "Adrenaline": 19
+    },
+    "id": 85
+  },
+  {
+    "name": "Evotavs",
+    "level": 50,
+    "stats": {
+      "armour": {
+        "flat": 400,
+        "percent": 0
+      },
+      "health": {
+        "flat": 350,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 30
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": -12
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -12
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 15
+      }
+    },
+    "materials": {
+      "Adrenaline": 10,
+      "Flintstone": 9,
+      "Lapis Lazuli": 6,
+      "Scale": 5
+    },
+    "id": 52
+  },
+  {
+    "name": "Melaneos",
+    "level": 50,
+    "stats": {
+      "strength": {
+        "flat": 3,
+        "percent": 18
+      },
+      "dexterity": {
+        "flat": 3,
+        "percent": -19
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 19
+      },
+      "intelligence": {
+        "flat": -3,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 8,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Scale": 21,
+      "Water Seal": 5,
+      "Flintstone": 3,
+      "Adrenaline": 1
+    },
+    "id": 86
+  },
+  {
+    "name": "Yas",
+    "level": 51,
+    "stats": {
+      "armour": {
+        "flat": 158,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 87
+  },
+  {
+    "name": "Grills",
+    "level": 53,
+    "stats": {
+      "dexterity": {
+        "flat": -2,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -21
+      },
+      "constitution": {
+        "flat": -2,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -21
+      },
+      "intelligence": {
+        "flat": 3,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 9,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 88
+  },
+  {
+    "name": "Zombers",
+    "level": 54,
+    "stats": {
+      "strength": {
+        "flat": 4,
+        "percent": 18
+      },
+      "dexterity": {
+        "flat": 3,
+        "percent": 22
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 21
+      },
+      "critical_attack_value": {
+        "flat": 10,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Scale": 23,
+      "Water Seal": 5,
+      "Flintstone": 3
+    },
+    "id": 89
+  },
+  {
+    "name": "Xenphlames",
+    "level": 55,
+    "stats": {
+      "armour": {
+        "flat": 151,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 19
+      }
+    },
+    "materials": {
+      "Storm Rune": 21,
+      "Sulphur": 12
+    },
+    "id": 90
+  },
+  {
+    "name": "Liloels",
+    "level": 56,
+    "stats": {
+      "constitution": {
+        "flat": -2,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": -4,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 3,
+        "percent": 21
+      },
+      "healing": {
+        "flat": 48,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bull's Horn": 2,
+      "Garnet": 31
+    },
+    "id": 91
+  },
+  {
+    "name": "Sphingens",
+    "level": 58,
+    "stats": {
+      "strength": {
+        "flat": 3,
+        "percent": 26
+      },
+      "dexterity": {
+        "flat": 2,
+        "percent": 26
+      },
+      "charisma": {
+        "flat": 2,
+        "percent": 24
+      }
+    },
+    "materials": {
+      "Bull's Horn": 13,
+      "Potion of Perception": 12,
+      "Sulphur": 9
+    },
+    "id": 92
+  },
+  {
+    "name": "Korks",
+    "level": 59,
+    "stats": {
+      "armour": {
+        "flat": 113,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": -4,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 10,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 42,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bull's Horn": 11,
+      "Garnet": 1,
+      "Storm Rune": 3,
+      "Tincture of Stamina": 20
+    },
+    "id": 93
+  },
+  {
+    "name": "Purmanns",
+    "level": 60,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": -18
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -19
+      },
+      "charisma": {
+        "flat": -3,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 3,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 64,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 11,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bull's Horn": 1,
+      "Garnet": 32,
+      "Sulphur": 3
+    },
+    "id": 94
+  },
+  {
+    "name": "Trafans",
+    "level": 60,
+    "stats": {
+      "damage": {
+        "flat": 9,
+        "percent": 0
+      },
+      "armour": {
+        "flat": -200,
+        "percent": 0
+      },
+      "health": {
+        "flat": 500,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 13
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 25
+      }
+    },
+    "materials": {
+      "Garnet": 4,
+      "Storm Rune": 6,
+      "Tincture of Stamina": 6,
+      "Sulphur": 19
+    },
+    "id": 53
+  },
+  {
+    "name": "Cheggovs",
+    "level": 62,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 21
+      },
+      "dexterity": {
+        "flat": 3,
+        "percent": 24
+      },
+      "constitution": {
+        "flat": -3,
+        "percent": -19
+      },
+      "charisma": {
+        "flat": 4,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 11,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bull's Horn": 1,
+      "Garnet": 3,
+      "Potion of Perception": 30,
+      "Sulphur": 3
+    },
+    "id": 95
+  },
+  {
+    "name": "Fernabasts",
+    "level": 63,
+    "stats": {
+      "health": {
+        "flat": 74,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 3,
+        "percent": 22
+      },
+      "agility": {
+        "flat": -4,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 10,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 10,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 44,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bull's Horn": 12,
+      "Garnet": 1,
+      "Storm Rune": 1,
+      "Tincture of Stamina": 21,
+      "Sulphur": 4
+    },
+    "id": 96
+  },
+  {
+    "name": "Monychustas",
+    "level": 64,
+    "stats": {
+      "damage": {
+        "flat": -3,
+        "percent": 0
+      },
+      "strength": {
+        "flat": -4,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": -3,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -23
+      },
+      "charisma": {
+        "flat": -3,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 68,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 97
+  },
+  {
+    "name": "Barbekuus",
+    "level": 65,
+    "stats": {
+      "strength": {
+        "flat": 4,
+        "percent": 24
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 18
+      },
+      "charisma": {
+        "flat": 4,
+        "percent": 20
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -3
+      }
+    },
+    "materials": {
+      "Bull's Horn": 13,
+      "Garnet": 6,
+      "Tincture of Stamina": 10,
+      "Sulphur": 9
+    },
+    "id": 98
+  },
+  {
+    "name": "Umbros",
+    "level": 67,
+    "stats": {
+      "armour": {
+        "flat": 199,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Storm Rune": 40
+    },
+    "id": 99
+  },
+  {
+    "name": "Doomeniks",
+    "level": 68,
+    "stats": {
+      "damage": {
+        "flat": -5,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": -22
+      },
+      "constitution": {
+        "flat": -3,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -29
+      },
+      "intelligence": {
+        "flat": 4,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 100
+  },
+  {
+    "name": "Leandronimus",
+    "level": 69,
+    "stats": {
+      "strength": {
+        "flat": 3,
+        "percent": 29
+      },
+      "agility": {
+        "flat": 3,
+        "percent": 21
+      },
+      "charisma": {
+        "flat": 3,
+        "percent": 28
+      }
+    },
+    "materials": {
+      "Bull's Horn": 17,
+      "Tincture of Stamina": 13,
+      "Sulphur": 11
+    },
+    "id": 101
+  },
+  {
+    "name": "Opiehnzas",
+    "level": 70,
+    "stats": {
+      "damage": {
+        "flat": 5,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 700,
+        "percent": 0
+      },
+      "health": {
+        "flat": 800,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 35
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": -10
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -10
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 25
+      }
+    },
+    "materials": {
+      "Garnet": 8,
+      "Storm Rune": 18,
+      "Tincture of Stamina": 2,
+      "Potion of Perception": 2,
+      "Sulphur": 12
+    },
+    "id": 54
+  },
+  {
+    "name": "Jennifers",
+    "level": 71,
+    "stats": {
+      "health": {
+        "flat": 94,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 3,
+        "percent": 25
+      },
+      "intelligence": {
+        "flat": -4,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Garnet": 13,
+      "Sulphur": 29
+    },
+    "id": 102
+  },
+  {
+    "name": "Stoybaers",
+    "level": 72,
+    "stats": {
+      "strength": {
+        "flat": -3,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": -5,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -30
+      },
+      "constitution": {
+        "flat": -5,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 3,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 76,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Garnet": 29,
+      "Tincture of Stamina": 10,
+      "Potion of Perception": 1,
+      "Sulphur": 1
+    },
+    "id": 103
+  },
+  {
+    "name": "Thorstens",
+    "level": 73,
+    "stats": {
+      "strength": {
+        "flat": 3,
+        "percent": 24
+      },
+      "dexterity": {
+        "flat": -5,
+        "percent": 27
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 28
+      },
+      "critical_attack_value": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bull's Horn": 6,
+      "Potion of Perception": 33,
+      "Sulphur": 4
+    },
+    "id": 104
+  },
+  {
+    "name": "Chucks",
+    "level": 74,
+    "stats": {
+      "armour": {
+        "flat": 194,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -22
+      }
+    },
+    "materials": {
+      "Bull's Horn": 21,
+      "Storm Rune": 23
+    },
+    "id": 105
+  },
+  {
+    "name": "Shivas",
+    "level": 76,
+    "stats": {
+      "charisma": {
+        "flat": -3,
+        "percent": -24
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 35
+      },
+      "healing": {
+        "flat": 72,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bull's Horn": 10,
+      "Garnet": 35
+    },
+    "id": 106
+  },
+  {
+    "name": "Zimbris",
+    "level": 77,
+    "stats": {
+      "strength": {
+        "flat": 0,
+        "percent": 33
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 27
+      },
+      "charisma": {
+        "flat": 5,
+        "percent": 28
+      },
+      "critical_attack_value": {
+        "flat": 16,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bull's Horn": 7,
+      "Potion of Perception": 34,
+      "Sulphur": 4
+    },
+    "id": 107
+  },
+  {
+    "name": "Sentarions",
+    "level": 78,
+    "stats": {
+      "armour": {
+        "flat": 208,
+        "percent": 0
+      },
+      "health": {
+        "flat": 117,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 12,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 13,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 52,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bull's Horn": 14,
+      "Garnet": 1,
+      "Storm Rune": 7,
+      "Tincture of Stamina": 24
+    },
+    "id": 108
+  },
+  {
+    "name": "Anchorons",
+    "level": 80,
+    "stats": {
+      "damage": {
+        "flat": -6,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -35
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -25
+      },
+      "intelligence": {
+        "flat": 4,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 76,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bull's Horn": 6,
+      "Garnet": 20,
+      "Tincture of Stamina": 9,
+      "Sulphur": 12
+    },
+    "id": 109
+  },
+  {
+    "name": "Ichorus",
+    "level": 80,
+    "stats": {
+      "damage": {
+        "flat": 15,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 40
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 12
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 20
+      },
+      "constitution": {
+        "flat": -20,
+        "percent": -15
+      }
+    },
+    "materials": {
+      "Garnet": 5,
+      "Tincture of Stamina": 5,
+      "Potion of Perception": 2,
+      "Sulphur": 35
+    },
+    "id": 55
+  },
+  {
+    "name": "Marcus",
+    "level": 81,
+    "stats": {
+      "intelligence": {
+        "flat": 20,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 85,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Garnet": 48
+    },
+    "id": 115
+  },
+  {
+    "name": "Tantus",
+    "level": 81,
+    "stats": {
+      "damage": {
+        "flat": 10,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 250,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 10,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 20,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 18,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 75,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bull's Horn": 11,
+      "Storm Rune": 4,
+      "Tincture of Stamina": 21,
+      "Sulphur": 12
+    },
+    "id": 114
+  },
+  {
+    "name": "Appius",
+    "level": 82,
+    "stats": {
+      "damage": {
+        "flat": 4,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 350,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 30,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 25,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 5,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bull's Horn": 2,
+      "Storm Rune": 17,
+      "Tincture of Stamina": 7,
+      "Potion of Perception": 9,
+      "Sulphur": 13
+    },
+    "id": 116
+  },
+  {
+    "name": "Decimus",
+    "level": 83,
+    "stats": {
+      "damage": {
+        "flat": 9,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 15,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 25,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Tincture of Stamina": 10,
+      "Potion of Perception": 7,
+      "Sulphur": 32
+    },
+    "id": 120
+  },
+  {
+    "name": "Lucius",
+    "level": 84,
+    "stats": {
+      "damage": {
+        "flat": 5,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 550,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 12,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 15,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 25,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 55,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 15,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Bull's Horn": 3,
+      "Garnet": 1,
+      "Storm Rune": 4,
+      "Tincture of Stamina": 27,
+      "Potion of Perception": 12,
+      "Sulphur": 2
+    },
+    "id": 122
+  },
+  {
+    "name": "Manius",
+    "level": 85,
+    "stats": {
+      "charisma": {
+        "flat": 25,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 25,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 25,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Emerald": 4,
+      "Crystal": 42,
+      "Gold Ore": 4
+    },
+    "id": 124
+  },
+  {
+    "name": "Mateus",
+    "level": 85,
+    "stats": {
+      "damage": {
+        "flat": 16,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 35,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": -10,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amethyst": 48,
+      "Emerald": 2
+    },
+    "id": 135
+  },
+  {
+    "name": "Dexterus",
+    "level": 86,
+    "stats": {
+      "damage": {
+        "flat": 5,
+        "percent": 0
+      },
+      "health": {
+        "flat": 200,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 20,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 20,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 20,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 20,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 20,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 20,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 5,
+      "Amethyst": 21,
+      "Emerald": 14,
+      "Crystal": 6,
+      "Gold Ore": 6
+    },
+    "id": 138
+  },
+  {
+    "name": "Servius",
+    "level": 86,
+    "stats": {
+      "damage": {
+        "flat": 8,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 12,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 25,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 25,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 12,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 8,
+      "Amethyst": 31,
+      "Emerald": 4,
+      "Crystal": 8
+    },
+    "id": 130
+  },
+  {
+    "name": "Dairus",
+    "level": 87,
+    "stats": {
+      "armour": {
+        "flat": 650,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 10,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 25,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 30,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 25,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 34,
+      "Amethyst": 1,
+      "Emerald": 3,
+      "Obsidian": 12
+    },
+    "id": 112
+  },
+  {
+    "name": "Spurius",
+    "level": 88,
+    "stats": {
+      "intelligence": {
+        "flat": 25,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 130,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Emerald": 52
+    },
+    "id": 132
+  },
+  {
+    "name": "Titus",
+    "level": 88,
+    "stats": {
+      "armour": {
+        "flat": 500,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 35,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 35,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 30,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 60,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Emerald": 3,
+      "Crystal": 29,
+      "Obsidian": 8,
+      "Gold Ore": 12
+    },
+    "id": 134
+  },
+  {
+    "name": "Sextus",
+    "level": 89,
+    "stats": {
+      "damage": {
+        "flat": 12,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 300,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 15,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 8,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 35,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 10,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 34,
+      "Amethyst": 12,
+      "Emerald": 1,
+      "Obsidian": 4,
+      "Gold Ore": 1
+    },
+    "id": 131
+  },
+  {
+    "name": "Gaius",
+    "level": 90,
+    "stats": {
+      "damage": {
+        "flat": 17,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 5,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 5,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 5,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 25,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 1,
+      "Amethyst": 22,
+      "Crystal": 31
+    },
+    "id": 118
+  },
+  {
+    "name": "Mandalus",
+    "level": 90,
+    "stats": {
+      "agility": {
+        "flat": 8,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 35,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 110,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 25,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 1,
+      "Emerald": 52
+    },
+    "id": 139
+  },
+  {
+    "name": "Silvanus",
+    "level": 91,
+    "stats": {
+      "intelligence": {
+        "flat": 45,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 120,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Emerald": 54
+    },
+    "id": 140
+  },
+  {
+    "name": "Antonius",
+    "level": 92,
+    "stats": {
+      "damage": {
+        "flat": 16,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 25,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 35,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 25,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 25,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 4,
+      "Amethyst": 18,
+      "Crystal": 30,
+      "Gold Ore": 3
+    },
+    "id": 142
+  },
+  {
+    "name": "Giganticus",
+    "level": 92,
+    "stats": {
+      "damage": {
+        "flat": 8,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 400,
+        "percent": 0
+      },
+      "health": {
+        "flat": 400,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 40,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 40,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 40,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amethyst": 23,
+      "Emerald": 10,
+      "Obsidian": 11,
+      "Gold Ore": 10
+    },
+    "id": 141
+  },
+  {
+    "name": "Quintus",
+    "level": 93,
+    "stats": {
+      "damage": {
+        "flat": 13,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 550,
+        "percent": 0
+      },
+      "health": {
+        "flat": 300,
+        "percent": 0
+      },
+      "strength": {
+        "flat": -20,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 30,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": -50,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 30,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 20,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 16,
+      "Amethyst": 8,
+      "Emerald": 2,
+      "Crystal": 25,
+      "Obsidian": 4
+    },
+    "id": 144
+  },
+  {
+    "name": "Tellus",
+    "level": 93,
+    "stats": {
+      "damage": {
+        "flat": 12,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 30,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 20,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 20,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 20,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 20,
+      "Amethyst": 12,
+      "Crystal": 19,
+      "Obsidian": 1,
+      "Gold Ore": 3
+    },
+    "id": 143
+  },
+  {
+    "name": "Lepidus",
+    "level": 94,
+    "stats": {
+      "damage": {
+        "flat": 12,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 300,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 30,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 30,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 30,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 30,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 30,
+      "Amethyst": 15,
+      "Emerald": 3,
+      "Obsidian": 5,
+      "Gold Ore": 3
+    },
+    "id": 145
+  },
+  {
+    "name": "Marcellus",
+    "level": 95,
+    "stats": {
+      "damage": {
+        "flat": 18,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 20,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 20,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 10,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amethyst": 36,
+      "Emerald": 3,
+      "Crystal": 17
+    },
+    "id": 146
+  },
+  {
+    "name": "Vergilius",
+    "level": 95,
+    "stats": {
+      "intelligence": {
+        "flat": -30,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 155,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Emerald": 56
+    },
+    "id": 147
+  },
+  {
+    "name": "Belisarius",
+    "level": 96,
+    "stats": {
+      "damage": {
+        "flat": 15,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 600,
+        "percent": 0
+      },
+      "health": {
+        "flat": 600,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 30,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": -35,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amethyst": 13,
+      "Emerald": 4,
+      "Crystal": 30,
+      "Obsidian": 8
+    },
+    "id": 148
+  },
+  {
+    "name": "Constantius",
+    "level": 97,
+    "stats": {
+      "damage": {
+        "flat": 12,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 400,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 15,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 20,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 20,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 15,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 20,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 4,
+      "Amethyst": 27,
+      "Emerald": 6,
+      "Crystal": 4,
+      "Obsidian": 12,
+      "Gold Ore": 4
+    },
+    "id": 149
+  },
+  {
+    "name": "Titanius",
+    "level": 98,
+    "stats": {
+      "damage": {
+        "flat": 18,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 25,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": -25,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 30,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 20,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": -30,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 23,
+      "Amethyst": 14,
+      "Emerald": 2,
+      "Crystal": 17,
+      "Gold Ore": 2
+    },
+    "id": 150
+  },
+  {
+    "name": "Avalonius",
+    "level": 99,
+    "stats": {
+      "damage": {
+        "flat": 8,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 700,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 35,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 20,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 20,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 40,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 24,
+      "Amethyst": 10,
+      "Emerald": 4,
+      "Obsidian": 13,
+      "Gold Ore": 7
+    },
+    "id": 151
+  },
+  {
+    "name": "Pontius",
+    "level": 99,
+    "stats": {
+      "damage": {
+        "flat": 14,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 500,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 10,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 20,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 15,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": -25,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 15,
+      "Amethyst": 13,
+      "Crystal": 22,
+      "Obsidian": 7,
+      "Gold Ore": 1
+    },
+    "id": 152
+  },
+  {
+    "name": "Aurelius",
+    "level": 100,
+    "stats": {
+      "agility": {
+        "flat": 15,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 145,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 15,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 3,
+      "Emerald": 56
+    },
+    "id": 154
+  },
+  {
+    "name": "Valerius",
+    "level": 100,
+    "stats": {
+      "damage": {
+        "flat": 19,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 25,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 25,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 6,
+      "Amethyst": 47,
+      "Crystal": 6
+    },
+    "id": 153
+  },
+  {
+    "name": "Lethe`s",
+    "level": 101,
+    "stats": {
+      "damage": {
+        "flat": 19,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 25,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 11
+      },
+      "constitution": {
+        "flat": 17,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": -38,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 33,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 2,
+      "Hydra Scale": 18,
+      "Sphinx Feather": 33,
+      "Sugilite": 5
+    },
+    "id": 155,
+    "underworld": true
+  },
+  {
+    "name": "Asphodel`s",
+    "level": 102,
+    "stats": {
+      "strength": {
+        "flat": 60,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 36,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 35
+      },
+      "charisma": {
+        "flat": 31,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 19
+      },
+      "critical_healing_value": {
+        "flat": 36,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 6,
+      "Hydra Scale": 10,
+      "Soul Essence": 5,
+      "Sugilite": 39
+    },
+    "id": 156,
+    "underworld": true
+  },
+  {
+    "name": "Sebastianus`",
+    "level": 103,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": 16,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 571,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 33,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 21,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 20,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 34,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 164,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 24,
+      "Hydra Scale": 13,
+      "Soul Essence": 2,
+      "Sphinx Feather": 1,
+      "Sugilite": 14,
+      "Typhon Leather": 6
+    },
+    "id": 157
+  },
+  {
+    "name": "Dragonus`",
+    "level": 104,
+    "underworld": true,
+    "stats": {
+      "armour": {
+        "flat": 768,
+        "percent": 0
+      },
+      "health": {
+        "flat": 647,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 34,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 37,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 8,
+        "percent": 25
+      }
+    },
+    "materials": {
+      "Almandin": 8,
+      "Soul Essence": 8,
+      "Sphinx Feather": 8,
+      "Sugilite": 6,
+      "Typhon Leather": 30
+    },
+    "id": 158
+  },
+  {
+    "name": "Mycandrilles`",
+    "level": 104,
+    "stats": {
+      "health": {
+        "flat": 468,
+        "percent": 0
+      },
+      "strength": {
+        "flat": -18,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 25,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 21
+      },
+      "constitution": {
+        "flat": 50,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 30
+      },
+      "critical_attack_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 45,
+      "Sugilite": 12,
+      "Sphinx Feather": 2,
+      "Hydra Scale": 2
+    },
+    "id": 159,
+    "underworld": true
+  },
+  {
+    "name": "Amulius",
+    "level": 105,
+    "stats": {
+      "damage": {
+        "flat": 16,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 15
+      },
+      "block_value": {
+        "flat": 31,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 56,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Dragon Scale": 34,
+      "Amethyst": 18,
+      "Crystal": 2,
+      "Gold Ore": 8
+    },
+    "id": 160
+  },
+  {
+    "name": "Tiberius`",
+    "level": 105,
+    "stats": {
+      "damage": {
+        "flat": 22,
+        "percent": 0
+      },
+      "health": {
+        "flat": 250,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 49,
+        "percent": 17
+      },
+      "dexterity": {
+        "flat": 25,
+        "percent": 35
+      },
+      "agility": {
+        "flat": 10,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 42,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scale": 42,
+      "Soul Essence": 8,
+      "Almandin": 8,
+      "Sugilite": 2,
+      "Sphinx Feather": 1
+    },
+    "id": 161,
+    "underworld": true
+  },
+  {
+    "name": "Ambrosius`",
+    "level": 106,
+    "stats": {
+      "damage": {
+        "flat": 23,
+        "percent": 0
+      },
+      "health": {
+        "flat": 250,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 17,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -10
+      },
+      "constitution": {
+        "flat": 39,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 39,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 51,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 2,
+      "Hydra Scale": 25,
+      "Soul Essence": 8,
+      "Sphinx Feather": 1,
+      "Sugilite": 26
+    },
+    "id": 162,
+    "underworld": true
+  },
+  {
+    "name": "Primulus`",
+    "level": 107,
+    "stats": {
+      "armour": {
+        "flat": 664,
+        "percent": 0
+      },
+      "health": {
+        "flat": 494,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 10
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 35
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 32
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 30
+      },
+      "intelligence": {
+        "flat": 17,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": -26,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 37,
+      "Typhon Leather": 13,
+      "Sugilite": 5,
+      "Sphinx Feather": 4,
+      "Soul Essence": 4,
+      "Hydra Scale": 1
+    },
+    "id": 164,
+    "underworld": true
+  },
+  {
+    "name": "Ursus`",
+    "level": 107,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": 9,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 900,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 36,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": -25,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 18,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 33,
+      "Typhon Leather": 13,
+      "Hydra Scale": 12,
+      "Sugilite": 2,
+      "Soul Essence": 2
+    },
+    "id": 163
+  },
+  {
+    "name": "Valentinus`",
+    "level": 107,
+    "stats": {
+      "armour": {
+        "flat": 900,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 39,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": -50,
+        "percent": 11
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 30
+      },
+      "intelligence": {
+        "flat": 47,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Typhon Leather": 28,
+      "Sugilite": 21,
+      "Hydra Scale": 8,
+      "Soul Essence": 6
+    },
+    "id": 165,
+    "underworld": true
+  },
+  {
+    "name": "Oranius`",
+    "level": 108,
+    "stats": {
+      "armour": {
+        "flat": 790,
+        "percent": 0
+      },
+      "health": {
+        "flat": 455,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": -35
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 24
+      },
+      "agility": {
+        "flat": 36,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 21,
+        "percent": 19
+      }
+    },
+    "materials": {
+      "Typhon Leather": 28,
+      "Soul Essence": 9,
+      "Sphinx Feather": 8,
+      "Hydra Scale": 8,
+      "Almandin": 5,
+      "Sugilite": 4
+    },
+    "id": 166,
+    "underworld": true
+  },
+  {
+    "name": "Mercurialis`",
+    "level": 109,
+    "stats": {
+      "damage": {
+        "flat": 10,
+        "percent": 0
+      },
+      "health": {
+        "flat": 700,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 25,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 43,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sphinx Feather": 47,
+      "Hydra Scale": 14,
+      "Sugilite": 3
+    },
+    "id": 168,
+    "underworld": true
+  },
+  {
+    "name": "Minucius`",
+    "level": 109,
+    "stats": {
+      "damage": {
+        "flat": 14,
+        "percent": 0
+      },
+      "health": {
+        "flat": 404,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 19,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 24,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 18
+      },
+      "constitution": {
+        "flat": -33,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 30
+      },
+      "threat": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scale": 32,
+      "Soul Essence": 15,
+      "Sugilite": 9,
+      "Almandin": 5,
+      "Sphinx Feather": 3
+    },
+    "id": 167,
+    "underworld": true
+  },
+  {
+    "name": "Caldus`",
+    "level": 110,
+    "stats": {
+      "damage": {
+        "flat": 17,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 651,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 36,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 40,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 41,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Amethyst": 24,
+      "Emerald": 23,
+      "Obsidian": 11,
+      "Gold Ore": 7
+    },
+    "id": 170
+  },
+  {
+    "name": "Sergius`",
+    "level": 110,
+    "underworld": true,
+    "stats": {
+      "armour": {
+        "flat": 605,
+        "percent": 0
+      },
+      "health": {
+        "flat": 500,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": -28
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": -19
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -27
+      },
+      "healing": {
+        "flat": 181,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 31,
+      "Sugilite": 24,
+      "Typhon Leather": 8,
+      "Hydra Scale": 2
+    },
+    "id": 169
+  },
+  {
+    "name": "Joves",
+    "level": 111,
+    "stats": {
+      "damage": {
+        "flat": 20,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 24
+      },
+      "charisma": {
+        "flat": -40,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 183,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 40,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 27,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scale": 19,
+      "Soul Essence": 4,
+      "Sphinx Feather": 2,
+      "Sugilite": 40,
+      "Typhon Leather": 1
+    },
+    "id": 172,
+    "underworld": true
+  },
+  {
+    "name": "Magnus`",
+    "level": 111,
+    "stats": {
+      "strength": {
+        "flat": 23,
+        "percent": 21
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": -35
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 14
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -19
+      },
+      "charisma": {
+        "flat": 24,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 181,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sugilite": 44,
+      "Hydra Scale": 8,
+      "Almandin": 6,
+      "Soul Essence": 4,
+      "Sphinx Feather": 2
+    },
+    "id": 171,
+    "underworld": true
+  },
+  {
+    "name": "Angelus`",
+    "level": 112,
+    "stats": {
+      "strength": {
+        "flat": 31,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": -45,
+        "percent": 8
+      },
+      "charisma": {
+        "flat": -18,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 200,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 21,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sugilite": 47,
+      "Almandin": 10,
+      "Hydra Scale": 6,
+      "Soul Essence": 3,
+      "Typhon Leather": 1
+    },
+    "id": 173,
+    "underworld": true
+  },
+  {
+    "name": "Gratius`",
+    "level": 113,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": 17,
+        "percent": 0
+      },
+      "health": {
+        "flat": 519,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 38,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": -19,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 21
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 30
+      },
+      "critical_attack_value": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 37,
+      "Hydra Scale": 22,
+      "Soul Essence": 3,
+      "Sugilite": 2,
+      "Sphinx Feather": 2
+    },
+    "id": 174
+  },
+  {
+    "name": "Arpagius`",
+    "level": 114,
+    "stats": {
+      "damage": {
+        "flat": 21,
+        "percent": 0
+      },
+      "health": {
+        "flat": 324,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 21,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 22
+      },
+      "constitution": {
+        "flat": -13,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 30
+      },
+      "threat": {
+        "flat": 52,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scale": 41,
+      "Soul Essence": 18,
+      "Sugilite": 4,
+      "Sphinx Feather": 3
+    },
+    "id": 175,
+    "underworld": true
+  },
+  {
+    "name": "Pilatus`",
+    "level": 115,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": 13,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 617,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 57,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 33,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scale": 41,
+      "Typhon Leather": 21,
+      "Sphinx Feather": 6
+    },
+    "id": 176
+  },
+  {
+    "name": "Camillus`",
+    "level": 116,
+    "stats": {
+      "armour": {
+        "flat": 491,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 31,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 20,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 10,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 30
+      }
+    },
+    "materials": {
+      "Typhon Leather": 31,
+      "Hydra Scale": 13,
+      "Soul Essence": 12,
+      "Almandin": 8,
+      "Sphinx Feather": 4
+    },
+    "id": 177,
+    "underworld": true
+  },
+  {
+    "name": "Caesius`",
+    "level": 117,
+    "stats": {
+      "damage": {
+        "flat": 12,
+        "percent": 0
+      },
+      "strength": {
+        "flat": -22,
+        "percent": 23
+      },
+      "constitution": {
+        "flat": 47,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 44,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 43,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 26,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sugilite": 44,
+      "Hydra Scale": 24,
+      "Typhon Leather": 1
+    },
+    "id": 178,
+    "underworld": true
+  },
+  {
+    "name": "Gratias",
+    "level": 118,
+    "stats": {
+      "dexterity": {
+        "flat": 0,
+        "percent": 12
+      },
+      "healing": {
+        "flat": 164,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 61,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 3,
+      "Soul Essence": 19,
+      "Sugilite": 47
+    },
+    "id": 179,
+    "underworld": true
+  },
+  {
+    "name": "Auroras",
+    "level": 119,
+    "stats": {
+      "armour": {
+        "flat": 557,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 8
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 15
+      },
+      "critical_healing_value": {
+        "flat": 43,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 37,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sphinx Feather": 37,
+      "Sugilite": 22,
+      "Typhon Leather": 9,
+      "Soul Essence": 1,
+      "Hydra Scale": 1
+    },
+    "id": 180,
+    "underworld": true
+  },
+  {
+    "name": "Africanus`",
+    "level": 120,
+    "stats": {
+      "health": {
+        "flat": 537,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 16
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -18
+      },
+      "intelligence": {
+        "flat": 35,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sugilite": 58,
+      "Almandin": 12
+    },
+    "id": 183,
+    "underworld": true
+  },
+  {
+    "name": "Aulus`",
+    "level": 120,
+    "underworld": true,
+    "stats": {
+      "damage": {
+        "flat": 13,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 781,
+        "percent": 0
+      },
+      "health": {
+        "flat": 466,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 18,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 11,
+        "percent": 27
+      },
+      "critical_healing_value": {
+        "flat": 50,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 50,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sphinx Feather": 35,
+      "Sugilite": 18,
+      "Hydra Scale": 10,
+      "Typhon Leather": 8
+    },
+    "id": 182
+  },
+  {
+    "name": "Porcius`",
+    "level": 120,
+    "stats": {
+      "damage": {
+        "flat": 5,
+        "percent": 0
+      },
+      "strength": {
+        "flat": -21,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 10,
+        "percent": 25
+      },
+      "agility": {
+        "flat": 36,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 28
+      },
+      "intelligence": {
+        "flat": 46,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sugilite": 24,
+      "Hydra Scale": 24,
+      "Sphinx Feather": 11,
+      "Almandin": 11
+    },
+    "id": 184
+  },
+  {
+    "name": "Scribonius`",
+    "level": 120,
+    "stats": {
+      "dexterity": {
+        "flat": 18,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 70
+    },
+    "id": 181,
+    "underworld": true
+  },
+  {
+    "name": "Gaias",
+    "level": 130,
+    "underworld": false,
+    "stats": {
+      "damage": {
+        "flat": 20,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 827,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 10,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 15
+      },
+      "healing": {
+        "flat": 164,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scale": 8,
+      "Soul Essence": 55,
+      "Sphinx Feather": 1,
+      "Sugilite": 8,
+      "Typhon Leather": 5
+    },
+    "id": 185
+  },
+  {
+    "name": "Accas",
+    "level": 140,
+    "stats": {
+      "strength": {
+        "flat": 8,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 14,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": -34,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 19,
+        "percent": 26
+      },
+      "critical_healing_value": {
+        "flat": 50,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 44,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scale": 1,
+      "Soul Essence": 73,
+      "Sphinx Feather": 1,
+      "Sugilite": 8
+    },
+    "id": 186
+  },
+  {
+    "name": "Quintas",
+    "level": 150,
+    "stats": {
+      "damage": {
+        "flat": 12,
+        "percent": 0
+      },
+      "health": {
+        "flat": 677,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": -17,
+        "percent": 26
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 30
+      },
+      "block_value": {
+        "flat": 42,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 52,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scale": 2,
+      "Soul Essence": 45,
+      "Sphinx Feather": 6,
+      "Sugilite": 35
+    },
+    "id": 187
+  },
+  {
+    "name": "Timotius`",
+    "level": 155,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 22,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 1041,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 21,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 41
+      },
+      "block_value": {
+        "flat": 25,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 28,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sugilite": 49,
+      "Resin": 5,
+      "Boar Tusk": 3,
+      "Tin Ore": 19
+    },
+    "id": 189
+  },
+  {
+    "name": "Elegarius`",
+    "level": 155,
+    "new": true,
+    "stats": {
+      "agility": {
+        "flat": 21,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 10
+      },
+      "charisma": {
+        "flat": 13,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 31,
+        "percent": 11
+      },
+      "healing": {
+        "flat": 279,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 65,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 5,
+      "Soul Essence": 17,
+      "Resin": 32,
+      "Boar Tusk": 17,
+      "Mead": 20
+    },
+    "id": 9996
+  },
+  {
+    "name": "Darius`",
+    "level": 155,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 23,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 283,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 34,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 11,
+        "percent": 19
+      },
+      "agility": {
+        "flat": 20,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 9
+      },
+      "intelligence": {
+        "flat": 51,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Typhon Leather": 15,
+      "Mead": 76
+    },
+    "id": 190
+  },
+  {
+    "name": "Cassius`",
+    "level": 155,
+    "new": true,
+    "stats": {
+      "health": {
+        "flat": 669,
+        "percent": 0
+      },
+      "strength": {
+        "flat": -4,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 19
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -25
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 8
+      },
+      "charisma": {
+        "flat": 35,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 55,
+        "percent": 25
+      },
+      "healing": {
+        "flat": 140,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Soul Essence": 5,
+      "Typhon Leather": 13,
+      "Resin": 15,
+      "Lead Ore": 58
+    },
+    "id": 191
+  },
+  {
+    "name": "Varus`",
+    "level": 157,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 22,
+        "percent": 0
+      },
+      "health": {
+        "flat": 656,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 9
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 21
+      },
+      "critical_attack_value": {
+        "flat": 35,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 43,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 30,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 45,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sphinx Feather": 5,
+      "Resin": 6,
+      "Mead": 58,
+      "Tin Ore": 22
+    },
+    "id": 192
+  },
+  {
+    "name": "Horatius`",
+    "level": 158,
+    "new": true,
+    "stats": {
+      "strength": {
+        "flat": 32,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 19,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 13,
+        "percent": 20
+      },
+      "critical_healing_value": {
+        "flat": 59,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 45,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 2,
+      "Tin Ore": 45,
+      "Lead Ore": 45
+    },
+    "id": 9992
+  },
+  {
+    "name": "Pliny's",
+    "level": 159,
+    "new": true,
+    "stats": {
+      "constitution": {
+        "flat": 57,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 21,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 5,
+      "Hydra Scale": 16,
+      "Sphinx Feather": 4,
+      "Sugilite": 48,
+      "Tin Ore": 1
+    },
+    "id": 9991
+  },
+  {
+    "name": "Zenobius`",
+    "level": 160,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 17,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 34,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 11,
+        "percent": 9
+      },
+      "agility": {
+        "flat": 21,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": -10,
+        "percent": 10
+      },
+      "intelligence": {
+        "flat": 31,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Soul Essence": 9,
+      "Typhon Leather": 23,
+      "Boar Tusk": 48,
+      "Lead Ore": 15
+    },
+    "id": 197
+  },
+  {
+    "name": "Nicodemus`",
+    "level": 160,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 24,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 765,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 34
+      },
+      "dexterity": {
+        "flat": 25,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 19,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -13
+      },
+      "critical_attack_value": {
+        "flat": 37,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 3,
+      "Sphinx Feather": 2,
+      "Tin Ore": 25,
+      "Lead Ore": 17
+    },
+    "id": 196
+  },
+  {
+    "name": "Crispinus`",
+    "level": 160,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 21,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 251,
+        "percent": 0
+      },
+      "health": {
+        "flat": 685,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 8
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 21
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 11
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 17
+      },
+      "intelligence": {
+        "flat": 58,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Boar Tusk": 70,
+      "Mead": 24
+    },
+    "id": 198
+  },
+  {
+    "name": "Caelius`",
+    "level": 160,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 220,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -30
+      },
+      "intelligence": {
+        "flat": 54,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 279,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 63,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scales": 12,
+      "Sphinx Feather": 3,
+      "Resin": 13,
+      "Mead": 5,
+      "Lead Ore": 60
+    },
+    "id": 9987
+  },
+  {
+    "name": "Regulus`",
+    "level": 162,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 212,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 58,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 45,
+        "percent": 22
+      },
+      "healing": {
+        "flat": 441,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 64,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 5,
+      "Soul Essence": 7,
+      "Boar Tusk": 19,
+      "Mead": 47,
+      "Lead Ore": 16
+    },
+    "id": 200
+  },
+  {
+    "name": "Florentinus`",
+    "level": 162,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 14,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 311,
+        "percent": 0
+      },
+      "health": {
+        "flat": 701,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 9
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 34
+      },
+      "block_value": {
+        "flat": 50,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 33,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 45,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Resin": 58,
+      "Boar Tusk": 29,
+      "Lead Ore": 8
+    },
+    "id": 9986
+  },
+  {
+    "name": "Honoratus`",
+    "level": 163,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 642,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 34,
+        "percent": 14
+      },
+      "agility": {
+        "flat": 19,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 44,
+        "percent": 21
+      },
+      "charisma": {
+        "flat": 14,
+        "percent": 38
+      },
+      "threat": {
+        "flat": 47,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 7,
+      "Sphinx Feather": 5,
+      "Typhon Leather": 26,
+      "Boar Tusk": 50,
+      "Lead Ore": 9
+    },
+    "id": 9985
+  },
+  {
+    "name": "Secundus`",
+    "level": 165,
+    "new": true,
+    "stats": {
+      "intelligence": {
+        "flat": 64,
+        "percent": 32
+      },
+      "healing": {
+        "flat": 288,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Resin": 69,
+      "Mead": 18,
+      "Lead Ore": 10
+    },
+    "id": 202
+  },
+  {
+    "name": "Proculus`",
+    "level": 165,
+    "new": true,
+    "stats": {
+      "health": {
+        "flat": 695,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 6
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 10
+      },
+      "intelligence": {
+        "flat": 62,
+        "percent": 16
+      }
+    },
+    "materials": {
+      "Soul Essence": 3,
+      "Sphinx Feather": 3,
+      "Sugilite": 4,
+      "Boar Tusk": 14,
+      "Mead": 13,
+      "Tin Ore": 60
+    },
+    "id": 205
+  },
+  {
+    "name": "Peregrinus`",
+    "level": 165,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 18,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 821,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 21,
+        "percent": 44
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -12
+      },
+      "critical_attack_value": {
+        "flat": 44,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 4,
+      "Hydra Scale": 14,
+      "Sugilite": 11,
+      "Tin Ore": 67
+    },
+    "id": 203
+  },
+  {
+    "name": "Marinus`",
+    "level": 165,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 26,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 34,
+        "percent": 19
+      },
+      "dexterity": {
+        "flat": 11,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 21,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 10
+      },
+      "intelligence": {
+        "flat": 64,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sphinx Feather": 1,
+      "Typhon Leather": 8,
+      "Resin": 82,
+      "Mead": 6
+    },
+    "id": 204
+  },
+  {
+    "name": "Victorinus`",
+    "level": 167,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 25,
+        "percent": 0
+      },
+      "health": {
+        "flat": 650,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -5
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 45
+      },
+      "block_value": {
+        "flat": 49,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 47,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Soul Essence": 11,
+      "Sugilite": 21,
+      "Lead Ore": 65
+    },
+    "id": 206
+  },
+  {
+    "name": "Nonius`",
+    "level": 168,
+    "new": true,
+    "stats": {
+      "strength": {
+        "flat": 37,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 19,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -25
+      },
+      "charisma": {
+        "flat": 15,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 44
+      },
+      "healing": {
+        "flat": 180,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 71,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 47,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sphinx Feather": 1,
+      "Resin": 48,
+      "Tin Ore": 49
+    },
+    "id": 9979
+  },
+  {
+    "name": "Galerius`",
+    "level": 168,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 21,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 340,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": -35
+      },
+      "dexterity": {
+        "flat": 39,
+        "percent": 42
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 31
+      },
+      "intelligence": {
+        "flat": 60,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 39,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Resin": 7,
+      "Boar Tusk": 18,
+      "Mead": 69,
+      "Tin Ore": 4
+    },
+    "id": 208
+  },
+  {
+    "name": "Cornelius`",
+    "level": 170,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 620,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 41
+      },
+      "agility": {
+        "flat": 19,
+        "percent": -21
+      },
+      "constitution": {
+        "flat": -8,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Resin": 6,
+      "Boar Tusk": 14,
+      "Mead": 11,
+      "Lead Ore": 69
+    },
+    "id": 9977
+  },
+  {
+    "name": "Acrobas`",
+    "level": 170,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 28,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 35,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 5,
+        "percent": 8
+      },
+      "agility": {
+        "flat": 21,
+        "percent": -21
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 18
+      },
+      "intelligence": {
+        "flat": 68,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 90,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Soul Essence": 9,
+      "Sugilite": 19,
+      "Resin": 72
+    },
+    "id": 210
+  },
+  {
+    "name": "Flavius`",
+    "level": 172,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 20,
+        "percent": 0
+      },
+      "health": {
+        "flat": 691,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 10
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 49
+      },
+      "healing": {
+        "flat": 50,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 47,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 42,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scale": 39,
+      "Sphinx Feather": 4,
+      "Sugilite": 11,
+      "Mead": 38,
+      "Tin Ore": 5,
+      "Lead Ore": 5
+    },
+    "id": 211
+  },
+  {
+    "name": "Claudius`",
+    "level": 173,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 28,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 1158,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 46
+      },
+      "dexterity": {
+        "flat": 22,
+        "percent": -5
+      },
+      "agility": {
+        "flat": 19,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": -6,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 33,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sugilite": 12,
+      "Resin": 18,
+      "Boar Tusk": 67,
+      "Lead Ore": 3
+    },
+    "id": 212
+  },
+  {
+    "name": "Taurus`",
+    "level": 175,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 28,
+        "percent": 0
+      },
+      "health": {
+        "flat": 715,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -35
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 48
+      },
+      "healing": {
+        "flat": 140,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 51,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 45,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Soul Essence": 6,
+      "Almandin": 5,
+      "Mead": 21,
+      "Tin Ore": 22,
+      "Lead Ore": 49
+    },
+    "id": 213
+  },
+  {
+    "name": "Junius`",
+    "level": 177,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 220,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 36,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 20,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 14,
+        "percent": 50
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -30
+      },
+      "critical_healing_value": {
+        "flat": 71,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 43,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Typhon Leather": 18,
+      "Resin": 18,
+      "Tin Ore": 64,
+      "Lead Ore": 5
+    },
+    "id": 214
+  },
+  {
+    "name": "Herestia`s",
+    "level": 178,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 26,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 1187,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": -5
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": -5
+      },
+      "agility": {
+        "flat": 0,
+        "percent": -5
+      },
+      "intelligence": {
+        "flat": 20,
+        "percent": 50
+      },
+      "healing": {
+        "flat": 326,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scale": 13,
+      "Sugilite": 11,
+      "Blood Garnet": 5,
+      "Mead": 60,
+      "Tin Ore": 15
+    },
+    "id": 215
+  },
+  {
+    "name": "Saturninus",
+    "level": 180,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 28,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 785,
+        "percent": 0
+      },
+      "health": {
+        "flat": 812,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 49
+      },
+      "constitution": {
+        "flat": 34,
+        "percent": 11
+      },
+      "block_value": {
+        "flat": 53,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 41,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 137,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sphinx Feather": 3,
+      "Sugilite": 12,
+      "Boar Tusk": 71,
+      "Tin Ore": 18
+    },
+    "id": 216
+  },
+  {
+    "name": "Baurus`",
+    "level": 182,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 29,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 1227,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 41,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 47
+      },
+      "agility": {
+        "flat": 21,
+        "percent": 27
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -8
+      },
+      "critical_attack_value": {
+        "flat": 40,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 7,
+      "Soul Essence": 12,
+      "Mead": 88
+    },
+    "id": 217
+  },
+  {
+    "name": "Atticus`",
+    "level": 183,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 27,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 30,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 35,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 10,
+        "percent": 28
+      },
+      "agility": {
+        "flat": 20,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 12
+      },
+      "intelligence": {
+        "flat": 68,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Typhon Leather": 29,
+      "Mead": 6,
+      "Tin Ore": 19,
+      "Lead Ore": 53
+    },
+    "id": 218
+  },
+  {
+    "name": "Severus`",
+    "level": 185,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 19,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 625,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 39,
+        "percent": 22
+      },
+      "dexterity": {
+        "flat": 33,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 21,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 12,
+        "percent": 47
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -25
+      }
+    },
+    "materials": {
+      "Soul Essence": 58,
+      "Blood Garnet": 13,
+      "Lead Ore": 36
+    },
+    "id": 9967
+  },
+  {
+    "name": "Julius`",
+    "level": 187,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 8,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 482,
+        "percent": 0
+      },
+      "health": {
+        "flat": 40,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": -10
+      },
+      "agility": {
+        "flat": -21,
+        "percent": -12
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 50
+      },
+      "healing": {
+        "flat": 252,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scale": 16,
+      "Resin": 5,
+      "Boar Tusk": 15,
+      "Mead": 10,
+      "Tin Ore": 64
+    },
+    "id": 9966
+  },
+  {
+    "name": "Trajan`s",
+    "level": 188,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 29,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 50,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 39,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 9,
+        "percent": 27
+      },
+      "agility": {
+        "flat": 20,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 11
+      },
+      "intelligence": {
+        "flat": 72,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Soul Essence": 7,
+      "Sphinx Feather": 4,
+      "Blood Garnet": 55,
+      "Mead": 22,
+      "Tin Ore": 23
+    },
+    "id": 221
+  },
+  {
+    "name": "Laelius`",
+    "level": 190,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 32,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 50,
+        "percent": 0
+      },
+      "health": {
+        "flat": 801,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 12
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 40
+      },
+      "block_value": {
+        "flat": 59,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 97,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Typhon Leather": 17,
+      "Boar Tusk": 20,
+      "Blood Garnet": 74
+    },
+    "id": 222
+  },
+  {
+    "name": "Scipio's",
+    "level": 192,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 240,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 20,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 12,
+        "percent": 28
+      },
+      "critical_healing_value": {
+        "flat": 82,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 97,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Resin": 20,
+      "Blood Garnet": 27,
+      "Mead": 50,
+      "Tin Ore": 9,
+      "Lead Ore": 6
+    },
+    "id": 9963
+  },
+  {
+    "name": "Aurius`",
+    "level": 193,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 30,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 565,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 21,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 25,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 35
+      },
+      "threat": {
+        "flat": 30,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 13,
+      "Resin": 10,
+      "Boar Tusk": 31,
+      "Blood Garnet": 59
+    },
+    "id": 224
+  },
+  {
+    "name": "Calpurnicus`",
+    "level": 195,
+    "new": true,
+    "stats": {
+      "agility": {
+        "flat": 20,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -9
+      },
+      "healing": {
+        "flat": 367,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 88,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 60,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Blood Garnet": 29,
+      "Tin Ore": 72,
+      "Lead Ore": 13
+    },
+    "id": 225
+  },
+  {
+    "name": "Tacitus`",
+    "level": 197,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 30,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 978,
+        "percent": 0
+      },
+      "health": {
+        "flat": 442,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 30
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 15
+      },
+      "block_value": {
+        "flat": 58,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 132,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sphinx Feather": 6,
+      "Resin": 11,
+      "Boar Tusk": 7,
+      "Blood Garnet": 61,
+      "Mead": 30
+    },
+    "id": 226
+  },
+  {
+    "name": "Maximus`",
+    "level": 198,
+    "new": true,
+    "stats": {
+      "strength": {
+        "flat": 81,
+        "percent": 31
+      },
+      "intelligence": {
+        "flat": -6,
+        "percent": -12
+      }
+    },
+    "materials": {
+      "Resin": 11,
+      "Boar Tusk": 13,
+      "Blood Garnet": 81,
+      "Tin Ore": 11
+    },
+    "id": 9959
+  },
+  {
+    "name": "Helvius`",
+    "level": 198,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 32,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 726,
+        "percent": 0
+      },
+      "health": {
+        "flat": 40,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 38
+      },
+      "agility": {
+        "flat": 41,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 348,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 227
+  },
+  {
+    "name": "Aemilius`",
+    "level": 200,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 34,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 80,
+        "percent": 0
+      },
+      "health": {
+        "flat": 938,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": -12
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 50
+      },
+      "block_value": {
+        "flat": 60,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 82,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 5,
+      "Resin": 10,
+      "Boar Tusk": 19,
+      "Blood Garnet": 55,
+      "Mead": 5,
+      "Tin Ore": 23
+    },
+    "id": 229
+  },
+  {
+    "name": "Fabius`",
+    "level": 202,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 33,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 1479,
+        "percent": 0
+      },
+      "health": {
+        "flat": 50,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 19,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 20,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 45,
+        "percent": 11
+      },
+      "charisma": {
+        "flat": -24,
+        "percent": 50
+      },
+      "healing": {
+        "flat": 364,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Resin": 26,
+      "Blood Garnet": 61,
+      "Mead": 13,
+      "Tin Ore": 11,
+      "Lead Ore": 8
+    },
+    "id": 230
+  },
+  {
+    "name": "Astarius`",
+    "level": 203,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 32,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 40,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 44,
+        "percent": 13
+      },
+      "dexterity": {
+        "flat": 8,
+        "percent": 26
+      },
+      "agility": {
+        "flat": 20,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 79,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 6,
+      "Soul Essence": 7,
+      "Sugilite": 59,
+      "Boar Tusk": 22,
+      "Blood Garnet": 21,
+      "Tin Ore": 4
+    },
+    "id": 231
+  },
+  {
+    "name": "Gratianus`",
+    "level": 207,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 34,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 1496,
+        "percent": 0
+      },
+      "health": {
+        "flat": 140,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 20,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 31,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 48
+      },
+      "block_value": {
+        "flat": 58,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 48,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 40,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Soul Essence": 9,
+      "Resin": 5,
+      "Boar Tusk": 19,
+      "Blood Garnet": 53,
+      "Mead": 7,
+      "Lead Ore": 28
+    },
+    "id": 233
+  },
+  {
+    "name": "Valcarus`",
+    "level": 205,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 31,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 413,
+        "percent": 0
+      },
+      "health": {
+        "flat": 868,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 48
+      },
+      "dexterity": {
+        "flat": 14,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 12,
+        "percent": 12
+      },
+      "critical_attack_value": {
+        "flat": 41,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 61,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 71,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 8,
+      "Sphinx Feather": 8,
+      "Blood Garnet": 94,
+      "Mead": 11
+    },
+    "id": 232
+  },
+  {
+    "name": "Primus`",
+    "level": 210,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 31,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 1380,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 28,
+        "percent": 47
+      },
+      "agility": {
+        "flat": 19,
+        "percent": 16
+      },
+      "charisma": {
+        "flat": -6,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 36,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sphinx Feather": 6,
+      "Resin": 28,
+      "Boar Tusk": 59,
+      "Blood Garnet": 21,
+      "Tin Ore": 9
+    },
+    "id": 234
+  },
+  {
+    "name": "Acilius`",
+    "level": 212,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 33,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 140,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 45,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 7,
+        "percent": 6
+      },
+      "agility": {
+        "flat": 18,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 13
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": -34
+      },
+      "intelligence": {
+        "flat": 88,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sphinx Feather": 49,
+      "Hydra Scale": 19,
+      "Blood Garnet": 45,
+      "Soul Essence": 6,
+      "Mead": 5
+    },
+    "id": 235
+  },
+  {
+    "name": "Faustus`",
+    "level": 215,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 35,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 1615,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 31,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": -35
+      },
+      "agility": {
+        "flat": 18,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 24
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 49
+      },
+      "block_value": {
+        "flat": 33,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 220,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 236
+  },
+  {
+    "name": "Bassianus`",
+    "level": 217,
+    "new": true,
+    "stats": {
+      "armour": {
+        "flat": 840,
+        "percent": 0
+      },
+      "health": {
+        "flat": 891,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 33,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 31,
+        "percent": 5
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 11
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 13
+      },
+      "charisma": {
+        "flat": 41,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 89,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 9948
+  },
+  {
+    "name": "Augustus`",
+    "level": 220,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 37,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 860,
+        "percent": 0
+      },
+      "health": {
+        "flat": 853,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 47
+      },
+      "constitution": {
+        "flat": 41,
+        "percent": 14
+      },
+      "block_value": {
+        "flat": 63,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 55,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 40,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Almandin": 1,
+      "Hydra Scale": 4,
+      "Resin": 1,
+      "Boar Tusk": 3,
+      "Blood Garnet": 121
+    },
+    "id": 238
+  },
+  {
+    "name": "Domitius`",
+    "level": 222,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 34,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 1637,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 18,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": 47
+      },
+      "healing": {
+        "flat": 407,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 50,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scale": 15,
+      "Sphinx Feather": 3,
+      "Resin": 44,
+      "Boar Tusk": 6,
+      "Tin Ore": 50,
+      "Lead Ore": 12
+    },
+    "id": 239
+  },
+  {
+    "name": "Melior's",
+    "level": 225,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 21,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 354,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": 29
+      },
+      "constitution": {
+        "flat": 25,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 33,
+        "percent": 0
+      },
+      "intelligence": {
+        "flat": 33,
+        "percent": 0
+      },
+      "critical_attack_value": {
+        "flat": 51,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scale": 8,
+      "Sugilite": 2,
+      "Blood Garnet": 60,
+      "Almandin": 1,
+      "Lead Ore": 61
+    },
+    "id": 240
+  },
+  {
+    "name": "Aequitanius`",
+    "level": 227,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 35,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 1683,
+        "percent": 0
+      },
+      "health": {
+        "flat": 50,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 0,
+        "percent": 50
+      },
+      "dexterity": {
+        "flat": 0,
+        "percent": -6
+      },
+      "agility": {
+        "flat": 18,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Resin": 22,
+      "Sphinx Feather": 4,
+      "Blood Garnet": 74,
+      "Tin Ore": 6,
+      "Lead Ore": 27
+    },
+    "id": 241
+  },
+  {
+    "name": "Quietus",
+    "level": 230,
+    "new": true,
+    "stats": {
+      "intelligence": {
+        "flat": 95,
+        "percent": 0
+      },
+      "healing": {
+        "flat": 451,
+        "percent": 0
+      },
+      "critical_healing_value": {
+        "flat": 104,
+        "percent": 0
+      }
+    },
+    "materials": {},
+    "id": 242
+  },
+  {
+    "name": "Aquilius",
+    "level": 232,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 37,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 989,
+        "percent": 0
+      },
+      "health": {
+        "flat": 948,
+        "percent": 0
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 14
+      },
+      "charisma": {
+        "flat": 0,
+        "percent": 44
+      },
+      "block_value": {
+        "flat": 67,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 90,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Resin": 3,
+      "Sphinx Feather": 1,
+      "Typhon Leather": 4,
+      "Blood Garnet": 124,
+      "Almandin": 1,
+      "Lead Ore": 4
+    },
+    "id": 243
+  },
+  {
+    "name": "Cato`s",
+    "level": 235,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 39,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 1320,
+        "percent": 0
+      },
+      "health": {
+        "flat": 950,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 41
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 18
+      },
+      "block_value": {
+        "flat": 75,
+        "percent": 0
+      },
+      "hardening_value": {
+        "flat": 61,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 114,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sphinx Feather": 1,
+      "Resin": 3,
+      "Boar Tusk": 3,
+      "Blood Garnet": 127,
+      "Tin Ore": 2,
+      "Lead Ore": 1
+    },
+    "id": 244
+  },
+  {
+    "name": "Mercurius`",
+    "level": 237,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 39,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 1738,
+        "percent": 0
+      },
+      "agility": {
+        "flat": 18,
+        "percent": 48
+      },
+      "healing": {
+        "flat": 459,
+        "percent": 0
+      },
+      "threat": {
+        "flat": 40,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Hydra Scale": 33,
+      "Sphinx Feather": 7,
+      "Sugilite": 25,
+      "Resin": 10,
+      "Blood Garnet": 50,
+      "Tin Ore": 13
+    },
+    "id": 245
+  },
+  {
+    "name": "Egnatius`",
+    "level": 240,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 45,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 35,
+        "percent": 22
+      },
+      "agility": {
+        "flat": 33,
+        "percent": 0
+      },
+      "charisma": {
+        "flat": 25,
+        "percent": 31
+      },
+      "intelligence": {
+        "flat": 0,
+        "percent": -11
+      }
+    },
+    "materials": {
+      "Hydra Scale": 35,
+      "Sugilite": 23,
+      "Boar Tusk": 13,
+      "Blood Garnet": 53,
+      "Tin Ore": 9,
+      "Lead Ore": 7
+    },
+    "id": 246
+  },
+  {
+    "name": "Alvius`",
+    "level": 242,
+    "new": true,
+    "stats": {
+      "damage": {
+        "flat": 38,
+        "percent": 0
+      },
+      "armour": {
+        "flat": 414,
+        "percent": 0
+      },
+      "health": {
+        "flat": 993,
+        "percent": 0
+      },
+      "strength": {
+        "flat": 29,
+        "percent": 0
+      },
+      "dexterity": {
+        "flat": 21,
+        "percent": 33
+      },
+      "agility": {
+        "flat": 0,
+        "percent": 11
+      },
+      "constitution": {
+        "flat": 0,
+        "percent": 16
+      },
+      "critical_attack_value": {
+        "flat": 36,
+        "percent": 0
+      },
+      "block_value": {
+        "flat": 70,
+        "percent": 0
+      }
+    },
+    "materials": {
+      "Sugilite": 15,
+      "Blood Garnet": 92,
+      "Tin Ore": 17,
+      "Lead Ore": 18
+    },
+    "id": 247
+  }
+]

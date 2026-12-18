@@ -1,0 +1,4 @@
+Item data (bases, prefixes, suffixes, forging goods, recipes) copied from
+https://github.com/Djongov/gladiatus-fansite (static/data/items), MIT License,
+Copyright (c) 2026 Dimitar Dzhongov. The item stat formulas in gear.py follow that project's
+src/components/Item.tsx and CharacterPlanner/useCharacterState.ts.
